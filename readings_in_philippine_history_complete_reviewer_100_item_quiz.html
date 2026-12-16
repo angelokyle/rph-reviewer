@@ -1,0 +1,2718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readings in Philippine History: Course Synthesis & Conclusion — Complete Interactive Reviewer & 100-Item Quiz</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Merriweather', 'serif'],
+          },
+          colors: {
+            navy: '#1e293b',
+            amberAccent: '#d97706',
+            softBg: '#f8fafc',
+            emeraldCorrect: '#10b981',
+            crimsonWrong: '#ef4444',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom scrollbar and smooth animations */
+    html {
+      scroll-behavior: smooth;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeSlideUp 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-[#f8fafc] text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- STICKY TOP NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-[#1e293b] text-white shadow-lg border-b-4 border-[#d97706]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <!-- Brand / Title -->
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center shrink-0 text-amber-400 font-serif font-bold text-lg shadow-inner">
+            PH
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-white leading-snug">
+              Readings in Philippine History
+            </h1>
+            <p class="text-xs text-slate-300 font-medium">
+              Complete Study Reviewer &amp; 100-Item Practice Exam (Course Synthesis &amp; Conclusion)
+            </p>
+          </div>
+        </div>
+
+        <!-- Mode Switcher Tabs & Live Score Counter -->
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2.5">
+          <!-- Mode Switcher -->
+          <div class="inline-flex rounded-xl bg-slate-900/70 p-1 border border-slate-700" role="tablist">
+            <button
+              id="tab-reviewer"
+              onclick="switchMode('reviewer')"
+              class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 bg-[#d97706] text-white shadow"
+              role="tab"
+              aria-selected="true"
+            >
+              📖 Complete Study Reviewer
+            </button>
+            <button
+              id="tab-quiz"
+              onclick="switchMode('quiz')"
+              class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 text-slate-300 hover:text-white"
+              role="tab"
+              aria-selected="false"
+            >
+              ✍️ 100-Item MCQ Quiz
+            </button>
+          </div>
+
+          <!-- Live Score Counter Pill (Visible in Quiz Mode) -->
+          <div
+            id="live-score-pill"
+            class="hidden items-center gap-2.5 bg-slate-900/90 border border-slate-700 px-3.5 py-2 rounded-xl text-xs font-semibold shadow-inner"
+          >
+            <span class="text-emerald-400">Score: <strong id="header-score">0</strong> / <strong id="header-answered">0</strong></span>
+            <span class="text-slate-600">|</span>
+            <span class="text-amber-400">Accuracy: <strong id="header-accuracy">0%</strong></span>
+            <span class="text-slate-600">|</span>
+            <span class="text-sky-300">Progress: <strong id="header-progress">1</strong> / <strong id="header-total">100</strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ========================================================= -->
+    <!-- TAB 1: COMPLETE STUDY REVIEWER (ALL 18 PAGES COVERED)     -->
+    <!-- ========================================================= -->
+    <section id="reviewer-section" class="space-y-6 animate-fade-up">
+      <!-- Intro Banner & Search Controls -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 mb-2">
+              18-Page Course Synthesis • 11 Modules + References
+            </span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#1e293b] font-serif">
+              Understanding the Past to Shape the Future
+            </h2>
+            <p class="text-sm text-slate-600 mt-1">
+              Comprehensive, structured study notes covering Historiography, Primary Sources, Historical Controversies, Interdisciplinary Lenses, and Contemporary Philippine Issues.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 shrink-0">
+            <div class="relative">
+              <input
+                type="text"
+                id="reviewer-search"
+                oninput="filterReviewer()"
+                placeholder="Search terms, authors, dates..."
+                class="w-full sm:w-64 pl-9 pr-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#d97706] focus:border-[#d97706] bg-slate-50"
+              />
+              <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+              </svg>
+            </div>
+            <button
+              onclick="switchMode('quiz')"
+              class="px-4 py-2.5 rounded-xl bg-[#1e293b] hover:bg-slate-800 text-white text-sm font-semibold transition shadow-sm flex items-center justify-center gap-2"
+            >
+              <span>Take 100-Item Quiz</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick-Jump Module Pill Bar -->
+        <div class="mt-5 pt-4 border-t border-slate-100">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">Quick Jump to Module:</p>
+          <div id="module-pills" class="flex flex-wrap gap-2">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Reviewer Cards Container -->
+      <div id="reviewer-cards-container" class="grid grid-cols-1 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="reviewer-empty" class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center">
+        <p class="text-lg font-bold text-slate-700">No matching notes found</p>
+        <p class="text-sm text-slate-500 mt-1">Try searching another keyword or clear your search filter.</p>
+        <button onclick="clearSearch()" class="mt-4 px-4 py-2 rounded-xl bg-[#d97706] text-white text-sm font-semibold hover:bg-amber-700 transition">
+          Reset Filter
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 2: 100-ITEM MULTIPLE-CHOICE QUIZ                      -->
+    <!-- ========================================================= -->
+    <section id="quiz-section" class="hidden space-y-6">
+
+      <!-- Quiz Control Bar -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <button
+            onclick="toggleGridModal()"
+            class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#1e293b] text-xs sm:text-sm font-semibold transition flex items-center gap-2 border border-slate-200"
+          >
+            <span>🔢 Question Grid (1–100)</span>
+          </button>
+
+          <button
+            id="shuffle-btn"
+            onclick="toggleShuffle()"
+            class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#1e293b] text-xs sm:text-sm font-semibold transition flex items-center gap-2 border border-slate-200"
+          >
+            <span>🔀 Shuffle: OFF</span>
+          </button>
+
+          <button
+            onclick="openResetModal()"
+            class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 border border-rose-200"
+          >
+            <span>↺ Reset Quiz</span>
+          </button>
+        </div>
+
+        <!-- Mini Stats Badges -->
+        <div class="flex items-center gap-2 text-xs font-bold">
+          <span class="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200">
+            ✓ Correct: <span id="stat-correct">0</span>
+          </span>
+          <span class="px-3 py-1.5 rounded-xl bg-red-50 text-red-700 border border-red-200">
+            ✗ Wrong: <span id="stat-wrong">0</span>
+          </span>
+          <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 border border-slate-200">
+            Remaining: <span id="stat-remaining">100</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden shadow-inner">
+        <div id="quiz-progress-bar" class="bg-[#d97706] h-2.5 rounded-full transition-all duration-300" style="width: 1%;"></div>
+      </div>
+
+      <!-- Active Question Card -->
+      <div id="active-question-wrapper" class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden animate-fade-up">
+        <!-- Card Top Header -->
+        <div class="bg-[#1e293b] px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-2 text-white">
+          <div class="flex items-center gap-2.5">
+            <span id="q-number-badge" class="px-3 py-1 rounded-lg bg-[#d97706] text-white text-xs sm:text-sm font-extrabold tracking-wide">
+              Question 1 of 100
+            </span>
+            <span id="q-module-badge" class="px-3 py-1 rounded-lg bg-slate-700/80 text-amber-300 text-xs font-semibold border border-slate-600">
+              Module 1: Foundations of Historical Study
+            </span>
+          </div>
+          <span id="q-status-badge" class="text-xs font-semibold text-slate-300">
+            Select an option below
+          </span>
+        </div>
+
+        <!-- Question Body & Options -->
+        <div class="p-5 sm:p-8">
+          <h3 id="question-text" class="text-lg sm:text-xl font-bold text-[#1e293b] leading-relaxed mb-6">
+            Loading question...
+          </h3>
+
+          <!-- Options List -->
+          <div id="options-container" class="space-y-3">
+            <!-- Options injected dynamically -->
+          </div>
+
+          <!-- Explanation Box (Revealed Immediately After Selection) -->
+          <div id="explanation-box" class="hidden mt-6 rounded-2xl border-2 p-5 sm:p-6 animate-fade-up">
+            <div class="flex items-start gap-3">
+              <div id="explanation-icon" class="w-8 h-8 rounded-full flex items-center justify-center shrink-0 font-bold text-white text-sm mt-0.5">
+                ✓
+              </div>
+              <div class="flex-1">
+                <h4 id="explanation-heading" class="text-base font-extrabold mb-1">
+                  Correct!
+                </h4>
+                <p id="explanation-text" class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  Explanation goes here.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Self-Paced Navigation Controls -->
+          <div class="mt-7 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+            <button
+              id="prev-btn"
+              onclick="prevQuestion()"
+              class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed text-sm font-semibold transition"
+            >
+              ← Previous
+            </button>
+
+            <div class="flex items-center gap-3 ml-auto">
+              <button
+                id="finish-early-btn"
+                onclick="showFinalSummary()"
+                class="hidden px-4 py-2.5 rounded-xl border border-amber-500 text-amber-700 hover:bg-amber-50 text-sm font-semibold transition"
+              >
+                View Current Summary
+              </button>
+
+              <button
+                id="next-btn"
+                onclick="nextQuestion()"
+                class="hidden px-6 py-3 rounded-xl bg-[#d97706] hover:bg-amber-700 text-white text-sm sm:text-base font-bold shadow-md hover:shadow-lg transition flex items-center gap-2"
+              >
+                <span id="next-btn-label">Next Question →</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FINAL SCORE SUMMARY SCREEN -->
+      <div id="final-summary-wrapper" class="hidden space-y-6 animate-fade-up">
+        <!-- Hero Score Card -->
+        <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+          <div class="bg-[#1e293b] text-white p-6 sm:p-10 text-center border-b-4 border-[#d97706]">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
+              Exam Completed • Final Evaluation
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold font-serif">
+              Readings in Philippine History — Final Score
+            </h2>
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-6">
+              <div class="bg-slate-900/80 border border-slate-700 rounded-2xl px-8 py-5">
+                <p class="text-xs uppercase tracking-wider text-slate-400 font-bold">Total Score</p>
+                <p class="text-4xl sm:text-5xl font-extrabold text-amber-400 mt-1">
+                  <span id="final-score-num">0</span> <span class="text-2xl text-slate-400">/ <span id="final-total-num">100</span></span>
+                </p>
+              </div>
+              <div class="bg-slate-900/80 border border-slate-700 rounded-2xl px-8 py-5">
+                <p class="text-xs uppercase tracking-wider text-slate-400 font-bold">Overall Accuracy</p>
+                <p id="final-percentage" class="text-4xl sm:text-5xl font-extrabold text-emerald-400 mt-1">
+                  0%
+                </p>
+              </div>
+            </div>
+            <p id="final-tier-badge" class="mt-5 inline-block px-4 py-1.5 rounded-xl bg-white/10 text-amber-200 font-bold text-sm">
+              Performance Tier
+            </p>
+            <p id="final-feedback-msg" class="mt-2 max-w-2xl mx-auto text-sm text-slate-300 leading-relaxed">
+              Feedback message.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+              <button
+                onclick="resetQuiz(false)"
+                class="px-5 py-3 rounded-xl bg-[#d97706] hover:bg-amber-700 text-white text-sm font-bold shadow transition"
+              >
+                ↺ Retake Full 100-Item Quiz
+              </button>
+              <button
+                id="practice-missed-btn"
+                onclick="practiceMissedOnly()"
+                class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow transition"
+              >
+                🎯 Practice Missed Questions Only
+              </button>
+              <button
+                onclick="switchMode('reviewer')"
+                class="px-5 py-3 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-sm font-bold transition"
+              >
+                📖 Return to Study Reviewer
+              </button>
+            </div>
+          </div>
+
+          <!-- Module-by-Module Performance Breakdown -->
+          <div class="p-6 sm:p-8">
+            <h3 class="text-lg font-extrabold text-[#1e293b] mb-4">
+              📊 Module-by-Module Performance Breakdown
+            </h3>
+            <div id="module-breakdown-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <!-- Module breakdown cards populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Filterable Review of All Answered Questions -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+            <div>
+              <h3 class="text-lg font-extrabold text-[#1e293b]">
+                📝 Detailed Item-by-Item Answer Review
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-500">
+                Inspect your answers, verify the correct options, and review explanations.
+              </p>
+            </div>
+            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200">
+              <button
+                id="review-filter-all"
+                onclick="renderSummaryReview('all')"
+                class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-[#1e293b] text-white transition"
+              >
+                All Answered
+              </button>
+              <button
+                id="review-filter-wrong"
+                onclick="renderSummaryReview('wrong')"
+                class="px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition"
+              >
+                Incorrect Only
+              </button>
+            </div>
+          </div>
+
+          <div id="summary-review-list" class="space-y-4">
+            <!-- Review items populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- QUESTION GRID MODAL / DRAWER -->
+  <div id="grid-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-3xl w-full max-h-[85vh] flex flex-col overflow-hidden animate-fade-up">
+      <div class="bg-[#1e293b] text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <h3 class="text-base sm:text-lg font-extrabold">Question Navigator (1–100)</h3>
+          <p class="text-xs text-slate-300">Click any number to jump directly to that item</p>
+        </div>
+        <button onclick="toggleGridModal()" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-bold">
+          ✕ Close
+        </button>
+      </div>
+
+      <div class="px-6 py-3 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center gap-4 text-xs font-semibold">
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-emerald-500 inline-block"></span> Correct</span>
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-red-500 inline-block"></span> Incorrect</span>
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-amber-500 inline-block"></span> Current</span>
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-200 border border-slate-300 inline-block"></span> Unanswered</span>
+      </div>
+
+      <div id="question-grid-buttons" class="p-6 overflow-y-auto grid grid-cols-5 sm:grid-cols-10 gap-2">
+        <!-- 100 grid buttons populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM RESET CONFIRMATION MODAL (NO alert()/confirm() USED) -->
+  <div id="reset-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-md w-full p-6 animate-fade-up">
+      <h3 class="text-lg font-extrabold text-[#1e293b]">Reset Quiz Progress?</h3>
+      <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+        This will clear all your current answers and reset your score back to 0. Are you sure you want to start fresh?
+      </p>
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button
+          onclick="closeResetModal()"
+          class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 text-sm font-semibold transition"
+        >
+          Cancel
+        </button>
+        <button
+          onclick="confirmResetQuiz()"
+          class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-sm font-bold transition"
+        >
+          Yes, Reset Quiz
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1e293b] text-slate-400 border-t border-slate-800 py-5 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+      <p class="font-semibold text-slate-300">
+        Readings in Philippine History • Course Synthesis &amp; Conclusion Reviewer
+      </p>
+      <p>
+        "Con el recuerdo del pasado, entro en el porvenir." — Dr. Jose Rizal
+      </p>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT DATA & APPLICATION LOGIC                       -->
+  <!-- ========================================================= -->
+  <script>
+    // =========================================================================
+    // 1. COMPLETE STUDY REVIEWER DATA (11 MODULES + REFERENCES FROM 18-PAGE PDF)
+    // =========================================================================
+    const reviewerModules = [
+      {
+        id: "mod-1",
+        badge: "Module 1 • Pages 1–2",
+        title: "Foundations of Historical Study",
+        subtitle: "What is History & What Counts as Evidence?",
+        sections: [
+          {
+            heading: "Definition of History",
+            bullets: [
+              "<strong>Core Definition:</strong> The account of a person's or group's past reconstructed through written documents and other historical evidence."
+            ]
+          },
+          {
+            heading: "History for Whom? (The Written Bias)",
+            bullets: [
+              "<strong>Exclusively Written Records:</strong> Restricting history strictly to paper documents creates an incomplete narrative.",
+              "<strong>Social Class Discrimination:</strong> Marginalizes ordinary people and indigenous groups who were not recorded on paper.",
+              "<strong>Colonial &amp; Elite Lens:</strong> Written records were historically controlled by colonizers and ruling classes."
+            ]
+          },
+          {
+            heading: "Other Kinds of Historical Sources",
+            bullets: [
+              "<strong>Oral Traditions:</strong> Indigenous epics, folk songs, chants, and community storytelling.",
+              "<strong>Material Culture:</strong> Archaeological artifacts, tools, pottery, and heritage architecture.",
+              "<strong>Collective Memory:</strong> Lived experiences and communal memories passed across generations."
+            ]
+          }
+        ],
+        takeaway: "History isn't just what was written down by elites or colonizers. If we only look at paper records, we erase ordinary people—so historians also use epics, songs, artifacts, buildings, and community memory to get the full picture."
+      },
+      {
+        id: "mod-2",
+        badge: "Module 2 • Pages 2–4",
+        title: "The Study of Historical Writing",
+        subtitle: "Historiography & Schools of Thought",
+        sections: [
+          {
+            heading: "What is Historiography?",
+            bullets: [
+              "<strong>Object of Study:</strong> History itself — examining how a historical text was written, by whom, and in what context.",
+              "<strong>Methods &amp; Sources:</strong> Evaluates the specific historical methodology and evidence used by the author.",
+              "<strong>Auxiliary Disciplines:</strong> Collaborates with anthropology, sociology, psychology, economics, and biology."
+            ]
+          },
+          {
+            heading: "Major Schools of Historical Thought",
+            bullets: [
+              "<strong>Positivism:</strong> Relies strictly on empirical, verifiable written documents (<em>\"no document, no history\"</em>).",
+              "<strong>Postcolonialism:</strong> Challenges and deconstructs colonial narratives to recover suppressed local voices.",
+              "<strong>The Annales School:</strong> Focuses on long-term social, economic, and cultural structures rather than just political events.",
+              "<strong>Bagong Kasaysayan / Pantayong Pananaw (Zeus Salazar):</strong> Philippine history written by Filipinos, for Filipinos, in our own language and lens."
+            ]
+          }
+        ],
+        takeaway: "Historiography asks us to look behind the curtain of historical writing. History doesn't work alone—it teams up with psychology, economics, sociology, and anthropology. In the Philippines, Pantayong Pananaw shifts the lens so we tell our own story from our own perspective."
+      },
+      {
+        id: "mod-3",
+        badge: "Module 3 • Pages 4–5",
+        title: "Purpose & Nature of the Discipline",
+        subtitle: "Why Study History? Relevance & Objectivity",
+        sections: [
+          {
+            heading: "Relevance of Studying History",
+            bullets: [
+              "<strong>National Unity:</strong> Builds shared identity and collective consciousness to unite a nation.",
+              "<strong>Sense of the Present:</strong> Uses lessons from the past to explain what created our present-day society.",
+              "<strong>Learning from Mistakes:</strong> Prevents repeating past errors in governance, society, and civic life.",
+              "<strong>Understanding Real Life:</strong> The deeper you learn how events unfolded, the better you understand human reality."
+            ]
+          },
+          {
+            heading: "Subjective, Not \"Chismis\"",
+            bullets: [
+              "<strong>Anchored in Fact:</strong> History is strictly based on verified evidence — never rumor or mere opinion.",
+              "<strong>Reconstructing the Past:</strong> Historians access the past through sources, organizing facts into timelines and cause-and-effect.",
+              "<strong>The Historian's Lens:</strong> Every historian is shaped by their own context, environment, ideology, and education."
+            ]
+          }
+        ],
+        takeaway: "People sometimes dismiss history as 'chismis' or gossip because historians disagree. While historians bring their own backgrounds to their writing, true history is strictly anchored in verified evidence—never rumors."
+      },
+      {
+        id: "mod-4",
+        badge: "Module 4 • Pages 5–7",
+        title: "Historical Methodology",
+        subtitle: "Historical Sources & Criticism",
+        sections: [
+          {
+            heading: "Three Categories of Historical Sources",
+            bullets: [
+              "<strong>Primary Sources:</strong> Produced at the exact same time as the event, period, or subject being studied (e.g., chronicles, diaries, speeches, artifacts).",
+              "<strong>Secondary Sources:</strong> Produced later by an author who analyzed and used primary sources to write the material (e.g., textbooks, journal articles).",
+              "<strong>Tertiary Sources:</strong> Reference tools that index, identify, and locate primary and secondary sources (e.g., bibliographies, encyclopedias)."
+            ]
+          },
+          {
+            heading: "Historical Criticism (Two Essential Tests)",
+            bullets: [
+              "<strong>External Criticism (Authenticity — Physical Verification):</strong> Verifies the genuineness of evidence by examining physical traits (paper, ink, handwriting, date, and provenance). <em>Core Question: Is this historical document or artifact physically real and not a forgery?</em>",
+              "<strong>Internal Criticism (Credibility — Content Examination):</strong> Evaluates the truthfulness, accuracy, and factuality of the statements inside the source. <em>Core Question: Is the author credible, unbiased, and reporting facts accurately?</em>"
+            ]
+          }
+        ],
+        takeaway: "Before trusting any source, historians run two tests: External criticism verifies if the object or document is physically real, while internal criticism checks if the message inside is actually true."
+      },
+      {
+        id: "mod-5",
+        badge: "Module 5 • Pages 7–8",
+        title: "Content & Contextual Analysis",
+        subtitle: "Selected Primary Sources in Philippine History",
+        sections: [
+          {
+            heading: "Five Landmark Primary Sources",
+            bullets: [
+              "<strong>1. <em>The First Voyage Around the World</em> — Antonio Pigafetta:</strong> Documents early Spanish-indigenous encounters, pre-colonial society, and the Battle of Mactan (1521).",
+              "<strong>2. <em>Kartilya ng Katipunan</em> — Emilio Jacinto:</strong> Sets forth the moral code, civic virtues, and egalitarian principles guiding the Philippine Revolution.",
+              "<strong>3. <em>Proclamation of Philippine Independence</em> — Ambrosio Rianzares Bautista:</strong> Records the declaration of sovereignty in Kawit, Cavite (June 12, 1898) and explains the symbolic meaning of the Philippine flag.",
+              "<strong>4. <em>Political Caricatures of the American Era</em> — Alfred McCoy &amp; Alfredo Roces (1900–1941):</strong> Satirical cartoons exposing colonial politics, patronage, and everyday social struggles.",
+              "<strong>5. <em>Speech Before the U.S. Congress</em> — Pres. Corazon Aquino (1986):</strong> Celebrates the restoration of Philippine democracy after EDSA People Power and appeals for international support."
+            ]
+          }
+        ],
+        takeaway: "Examining both the content and historical context of these five landmark primary sources shows how power, resistance, and Filipino identity evolved from the Spanish era to modern democracy."
+      },
+      {
+        id: "mod-6",
+        badge: "Module 6 • Pages 8–10",
+        title: "Spaces for Conflict & Controversies",
+        subtitle: "Historical Interpretation & Multiperspectivity",
+        sections: [
+          {
+            heading: "Making Sense of the Past",
+            bullets: [
+              "<strong>Why Interpretations Vary:</strong> Depends on <em>who</em> reads the primary source, <em>when</em> it was read, and <em>how</em> it was read.",
+              "<strong>Tracking Shifts Over Time:</strong> Interpretations evolve; students of history must track how and why narratives change.",
+              "<strong>Multiperspectivity:</strong> Viewing historical events, figures, and societies from multiple viewpoints — each potentially valid yet partial.",
+              "<strong>Discrepancies &amp; Dissent:</strong> Contradictions and ambiguities across accounts naturally spark scholarly debate."
+            ]
+          },
+          {
+            heading: "Key Philippine Historical Controversies",
+            bullets: [
+              "<strong>The Code of Kalantiaw:</strong> Exposed as a 20th-century historical hoax rather than authentic pre-colonial law.",
+              "<strong>\"Sa Aking Mga Kabata\":</strong> Authorship debate questioning whether young Jose Rizal truly wrote the poem.",
+              "<strong>Site of the First Catholic Mass:</strong> Butuan vs. Limasawa (1521) — resolved in favor of Limasawa via primary logs.",
+              "<strong>The 1872 Cavite Mutiny:</strong> Spanish accounts (portrayed as a grand mutiny/conspiracy) vs. Filipino accounts (a localized labor/tax protest).",
+              "<strong>Rizal's Retraction &amp; Cry of Rebellion:</strong> Conflicting testimonies over Rizal's final hours and the exact date/site of the 1896 Cry (Pugad Lawin vs. Balintawak)."
+            ]
+          }
+        ],
+        takeaway: "History is full of spaces for conflict. Multiperspectivity teaches us that two witnesses can have equally valid, yet incomplete, views of the same event. Tracking how debates like Limasawa vs. Butuan or Rizal's retraction evolve sharpens critical thinking."
+      },
+      {
+        id: "mod-7",
+        badge: "Module 7 • Pages 10–12",
+        title: "Social, Political, Economic & Cultural Issues",
+        subtitle: "Interdisciplinary Lenses on Philippine Society",
+        sections: [
+          {
+            heading: "Connecting Past & Present",
+            bullets: [
+              "<strong>Historical Continuity:</strong> Today's problems are direct consequences of past decisions and events.",
+              "<strong>Interdisciplinary Necessity:</strong> Reading Philippine history requires a multi- and inter-disciplinary approach.",
+              "<strong>Context Shapes Action:</strong> Understanding human behavior requires examining how environment and history shape actions."
+            ]
+          },
+          {
+            heading: "Psychological & Indigenous Lenses",
+            bullets: [
+              "<strong>Social Psychology:</strong> How social interactions within groups and institutions affect individual behavior.",
+              "<strong>Cultural Psychology:</strong> How individuals are shaped by cultural practices — and actively shape culture in return.",
+              "<strong>Political Psychology:</strong> Understanding politics, leaders, and voter behavior through psychological perspectives.",
+              "<strong>Economic Psychology:</strong> Behavioral economics — analyzing economic choices across historical and cultural contexts.",
+              "<strong>Sikolohiyang Pilipino (Filipino Psychology):</strong> <em>Pagtuon ng pansin sa mga kaisipang Pilipino sa pamamagitan ng pag-aaral ng konseptong katutubo</em> (centering Filipino thought through indigenous concepts rather than purely Western models)."
+            ]
+          }
+        ],
+        takeaway: "To solve today's social, political, and economic problems, we combine history with psychology. Using Sikolohiyang Pilipino helps us understand how Filipinos think and act based on our own native concepts rather than purely Western models."
+      },
+      {
+        id: "mod-8",
+        badge: "Module 8 • Pages 12–13",
+        title: "Structural & Cultural Dynamics",
+        subtitle: "Cultural Contact, Syncretism & Borrowed Institutions",
+        sections: [
+          {
+            heading: "Cultural Contact & Borrowed Systems",
+            bullets: [
+              "<strong>Acculturation:</strong> Cultural change driven by political conquest and colonial imposition.",
+              "<strong>Amalgamation:</strong> Blending of distinct cultures rather than one group eliminating another.",
+              "<strong>Cultural Assimilation:</strong> One group gradually mixing and absorbing itself into another.",
+              "<strong>Borrowed Institutions:</strong> Philippine legal, political, and economic institutions originated abroad and evolved in foreign contexts."
+            ]
+          },
+          {
+            heading: "Syncretism & Institutional Loopholes",
+            bullets: [
+              "<strong>What is Syncretism?:</strong> Reconciling indigenous traditions with foreign or modern systems (seen in religion and the Philippine Constitution).",
+              "<strong>Distortion of Rules:</strong> When borrowed systems are altered from their original form, structural gaps emerge.",
+              "<strong>Vulnerability to Corruption:</strong> Powerful elites exploit cultural mismatches to circumvent laws — evident in Philippine agrarian reform and taxation history."
+            ]
+          }
+        ],
+        takeaway: "Because our government and legal systems were borrowed from colonizers, Filipinos practiced syncretism—blending local ways with foreign rules. However, altering these systems from their original form has often allowed powerful individuals to circumvent laws, fueling issues in taxation and agrarian reform."
+      },
+      {
+        id: "mod-9",
+        badge: "Module 9 • Pages 13–14",
+        title: "Critical Sociological Lens",
+        subtitle: "Five Questions to Analyze Power & Society",
+        sections: [
+          {
+            heading: "Uncovering Structural Roots",
+            bullets: [
+              "Foreign political and economic systems often fail to fit local realities. Historians apply sociological concepts to examine who holds leverage in society."
+            ]
+          },
+          {
+            heading: "The Five Sociological Questions",
+            bullets: [
+              "<strong>1.</strong> Who controls the production of knowledge?",
+              "<strong>2.</strong> Who controls the system of economic production?",
+              "<strong>3.</strong> Whose interest is being protected and advanced?",
+              "<strong>4.</strong> Who benefits most from the system?",
+              "<strong>5.</strong> Who holds more power?"
+            ]
+          }
+        ],
+        takeaway: "Whenever we examine a current issue—whether land ownership, media, or legislation—these five sociological questions expose who holds power and who truly benefits from the system."
+      },
+      {
+        id: "mod-10",
+        badge: "Module 10 • Pages 14–16",
+        title: "From Classroom to Community",
+        subtitle: "Doing History: Students as Agents of Social Change",
+        sections: [
+          {
+            heading: "Contributing to the National Narrative",
+            bullets: [
+              "<strong>Agents of Social Change:</strong> Students are active participants — not passive spectators — in shaping society.",
+              "<strong>Write Our Story:</strong> Participate in documenting both our past and our unfolding present.",
+              "<strong>Apply Historical Skills:</strong> Use source criticism, multiperspectivity, and evidence-based reasoning in civic life."
+            ]
+          },
+          {
+            heading: "Practical Ways to Practice History",
+            bullets: [
+              "<strong>Online &amp; Digital Research:</strong> Verify digital archives, digitized newspapers, and credible scholarly repositories.",
+              "<strong>Library &amp; Archival Research:</strong> Explore primary manuscripts, local collections, and municipal records.",
+              "<strong>Biographies &amp; Oral History:</strong> Record life histories of family members, elders, and local community builders.",
+              "<strong>National Heritage Month (May):</strong> Engage with museums, heritage sites, and cultural preservation every May."
+            ]
+          }
+        ],
+        takeaway: "You don't need to be a professional historian to do history. By interviewing elders for oral history, visiting local archives, and participating in National Heritage Month every May, you actively shape our nation's story."
+      },
+      {
+        id: "mod-11",
+        badge: "Module 11 • Pages 16–17",
+        title: "Conclusion & Liberating Education",
+        subtitle: "Knowing the Past, Changing the Future",
+        sections: [
+          {
+            heading: "Guiding Quotations for Liberating Education",
+            bullets: [
+              "<strong>Ambeth Ocampo (2022):</strong> <em>\"...history is about hope, not despair. History cannot repeat itself because it has no mind of its own... Rather, it is we who repeat history because we don't know it, or ignore it at our peril.\"</em>",
+              "<strong>Mark Twain:</strong> <em>\"History doesn't repeat itself, but it often rhymes.\"</em> (Recognizing recurring patterns empowers citizens to break cycles of injustice.)",
+              "<strong>Paulo Freire (Critical Pedagogy):</strong> <em>\"When education is not liberating, the dream of the oppressed is to become the oppressor.\"</em> (Echoing Simoun in <em>El Filibusterismo</em>: <em>\"Why independence, if the slaves of today will be the tyrants of tomorrow?\"</em>)",
+              "<strong>Dr. Jose Rizal (Authentic Historical Quotation):</strong> <em>\"Con el recuerdo del pasado, entro en el porvenir.\"</em> (\"I enter the future with a memory of the past.\")"
+            ]
+          }
+        ],
+        takeaway: "History does not trap us; as Ambeth Ocampo reminds us, history is about hope. When our education is truly liberating, knowing where we came from empowers us to build a fairer future."
+      },
+      {
+        id: "mod-ref",
+        badge: "References • Pages 17–18",
+        title: "Course Scholarly References",
+        subtitle: "Foundational Texts & Readings Cited in the Synthesis",
+        sections: [
+          {
+            heading: "Academic Bibliography",
+            bullets: [
+              "<strong>Candelaria, J. L. P., &amp; Alphora, V. C. (2018):</strong> <em>Readings in Philippine history</em> (1st ed.). Rex Book Store Inc.",
+              "<strong>Ivison, D. (2022, August 29):</strong> <em>Postcolonialism: Historical period</em>. Encyclopedia Britannica.",
+              "<strong>Jarrige, F. (2016, March 14):</strong> <em>E. P. Thompson: A life of struggle</em>. Books and Ideas.",
+              "<strong>McWebb, C., Lopez-Rocha, S., &amp; Arevalo-Guerrero, E. (n.d.):</strong> <em>Advancing intercultural competence for global learners</em>. University of Waterloo.",
+              "<strong>Mills, C. W. (1959):</strong> <em>The promise of the sociological imagination</em>. Oxford University Press.",
+              "<strong>Munz, P. (1993):</strong> <em>Philosophical Darwinism: On the origin of knowledge by means of natural selection</em>. Routledge.",
+              "<strong>Salazar, Z. A. (2000):</strong> <em>Ang pantayong pananaw sa agham panlipunan: Historiograpiya</em>. In A. Navarro, M. J. Rodriguez, &amp; V. Villan (Eds.), <em>Pantayong pananaw: Ugat at kabuluhan</em> (pp. 67–125). Palimbagan ng Lahi.",
+              "<strong>Sociological perspectives on social problems (2010):</strong> <em>Social Problems: Continuity and Change</em>. University of Minnesota Libraries Publishing.",
+              "<strong>Thompson, E. P. (1966):</strong> <em>History from below</em>. Times Literary Supplement, 279–280.",
+              "<strong>Worthy, L., Lavigne, T., &amp; Romero, F. (2020):</strong> <em>Culture and psychology</em>. Maricopa Community Colleges."
+            ]
+          }
+        ],
+        takeaway: "These ten foundational works anchor the course's interdisciplinary approach—combining Philippine historiography, 'history from below', sociological imagination, and cultural psychology."
+      }
+    ];
+
+    // =========================================================================
+    // 2. COMPLETE 100-ITEM MULTIPLE-CHOICE QUESTION BANK (ALL 18 PAGES COVERED)
+    // =========================================================================
+    const allQuestions = [
+      // --- MODULE 1: FOUNDATIONS OF HISTORICAL STUDY (Q1–Q9) ---
+      {
+        id: 1,
+        module: "Module 1: Foundations of Historical Study",
+        question: "According to the Course Synthesis, how is 'History' fundamentally defined?",
+        options: [
+          "The account of a person's or group's past reconstructed through written documents and other historical evidence",
+          "A chronological list of royal decrees and military victories preserved exclusively in state archives",
+          "The study of mythical legends and unverified oral rumors passed down by community elders",
+          "A predictive science that forecasts future political elections using statistical models"
+        ],
+        answer: 0,
+        explanation: "Module 1 explicitly defines history as 'the account of a person's or group's past reconstructed through written documents and other historical evidence'—emphasizing both written records and non-written evidence."
+      },
+      {
+        id: 2,
+        module: "Module 1: Foundations of Historical Study",
+        question: "Why does restricting historical inquiry exclusively to written paper documents create an incomplete narrative?",
+        options: [
+          "Paper documents are always forged by modern archaeologists",
+          "Written records were historically controlled by colonizers and ruling elites, marginalizing ordinary and indigenous people",
+          "Written texts cannot be translated into modern Philippine languages",
+          "Oral traditions are legally required to replace all written archives"
+        ],
+        answer: 1,
+        explanation: "The PDF explains under 'History for Whom? (The Written Bias)' that written records were historically controlled by colonizers and ruling classes, which creates social class discrimination and erases ordinary people and indigenous groups not recorded on paper."
+      },
+      {
+        id: 3,
+        module: "Module 1: Foundations of Historical Study",
+        question: "Which historical bias occurs when relying solely on written records overlooks ordinary citizens and indigenous communities who lacked access to formal documentation?",
+        options: [
+          "Technological determinism",
+          "Social class discrimination",
+          "Biological reductionism",
+          "Cartographic distortion"
+        ],
+        answer: 1,
+        explanation: "Under 'The Written Bias,' 'Social Class Discrimination' refers to how restricting history to paper documents marginalizes ordinary people and indigenous groups who were left out of elite written records."
+      },
+      {
+        id: 4,
+        module: "Module 1: Foundations of Historical Study",
+        question: "Indigenous epics, folk songs, chants, and community storytelling fall under which category of non-written historical sources?",
+        options: [
+          "Material Culture",
+          "Tertiary Reference Indices",
+          "Oral Traditions",
+          "Colonial Bureaucratic Registers"
+        ],
+        answer: 2,
+        explanation: "Module 1 classifies indigenous epics, folk songs, chants, and community storytelling as 'Oral Traditions,' which help historians recover voices excluded from paper documents."
+      },
+      {
+        id: 5,
+        module: "Module 1: Foundations of Historical Study",
+        question: "Archaeological artifacts, ancient tools, pottery, and heritage architecture are examples of what type of historical evidence?",
+        options: [
+          "Material Culture",
+          "Oral Traditions",
+          "Positivist Chronicles",
+          "Bibliographic Indices"
+        ],
+        answer: 0,
+        explanation: "'Material Culture' encompasses physical, tangible remnants of human activity such as archaeological artifacts, tools, pottery, and heritage architecture."
+      },
+      {
+        id: 6,
+        module: "Module 1: Foundations of Historical Study",
+        question: "How does 'Collective Memory' function as a valid source in historical reconstruction?",
+        options: [
+          "It consists of government census spreadsheets compiled every ten years",
+          "It preserves lived experiences and communal memories passed across generations",
+          "It relies strictly on carbon-dating volcanic rocks",
+          "It refers only to the personal diaries of colonial governors-general"
+        ],
+        answer: 1,
+        explanation: "Module 1 defines 'Collective Memory' as lived experiences and communal memories passed across generations, complementing oral traditions and material culture."
+      },
+      {
+        id: 7,
+        module: "Module 1: Foundations of Historical Study",
+        question: "Who historically controlled the production and preservation of written records in colonized societies, creating the 'Colonial & Elite Lens'?",
+        options: [
+          "Peasant farmers and upland indigenous communities",
+          "Colonizers and ruling classes",
+          "Foreign anthropologists from the 21st century",
+          "Public elementary school students"
+        ],
+        answer: 1,
+        explanation: "The synthesis notes that written records were historically controlled by colonizers and ruling classes, resulting in a 'Colonial & Elite Lens' that marginalized everyday people."
+      },
+      {
+        id: 8,
+        module: "Module 1: Foundations of Historical Study",
+        question: "What is the main takeaway of Module 1 regarding why historians use epics, songs, artifacts, and community memory alongside paper documents?",
+        options: [
+          "Because paper records were completely destroyed during World War II",
+          "Because relying only on paper erases ordinary people, whereas diverse sources reveal the full picture",
+          "Because artifacts are easier to memorize than written dates",
+          "Because written sources are never allowed in university research"
+        ],
+        answer: 1,
+        explanation: "As summarized on Page 2, 'If we only look at paper records, we erase ordinary people. That is why historians also use epics, songs, artifacts, buildings, and community memory to get the full picture.'"
+      },
+      {
+        id: 9,
+        module: "Module 1: Foundations of Historical Study",
+        question: "Which pairing correctly matches a non-written historical source category with its concrete example from the PDF?",
+        options: [
+          "Material Culture — Folk songs and chants",
+          "Oral Traditions — Pottery and heritage architecture",
+          "Collective Memory — Lived experiences passed across generations",
+          "Written Bias — Indigenous epics and community storytelling"
+        ],
+        answer: 2,
+        explanation: "Collective Memory is correctly paired with lived experiences and communal memories passed across generations. Folk songs belong to Oral Traditions, while pottery and architecture belong to Material Culture."
+      },
+
+      // --- MODULE 2: HISTORIOGRAPHY & SCHOOLS OF THOUGHT (Q10–Q18) ---
+      {
+        id: 10,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "What is the primary object of study in 'Historiography'?",
+        options: [
+          "Fossilized remains of prehistoric marine life",
+          "History itself — examining how a historical text was written, by whom, and in what context",
+          "Financial accounting rules for modern corporations",
+          "Meteorological patterns across the Pacific Ocean"
+        ],
+        answer: 1,
+        explanation: "Module 2 defines Historiography as the study of history itself—specifically examining how a historical text was written, by whom, in what context, and using what methods and sources."
+      },
+      {
+        id: 11,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "Which five auxiliary disciplines are explicitly identified in the PDF as collaborating with historiography?",
+        options: [
+          "Physics, chemistry, astronomy, calculus, and geology",
+          "Anthropology, sociology, psychology, economics, and biology",
+          "Architecture, civil engineering, robotics, nutrition, and pharmacology",
+          "Journalism, advertising, fashion design, culinary arts, and music"
+        ],
+        answer: 1,
+        explanation: "Page 3 explicitly lists anthropology, sociology, psychology, economics, and biology as the auxiliary disciplines that collaborate with historiography."
+      },
+      {
+        id: 12,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "Which historiographical school of thought is encapsulated by the strict dictum 'no document, no history'?",
+        options: [
+          "Postcolonialism",
+          "The Annales School",
+          "Positivism",
+          "Pantayong Pananaw"
+        ],
+        answer: 2,
+        explanation: "Positivism relies strictly on empirical, verifiable written documents and is famously associated with the rule 'no document, no history.'"
+      },
+      {
+        id: 13,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "What is the core objective of 'Postcolonialism' as a school of historical thought?",
+        options: [
+          "To glorify imperial expansion as a purely civilizing mission",
+          "To challenge and deconstruct colonial narratives in order to recover suppressed local voices",
+          "To focus exclusively on short-term military battles and diplomatic treaties",
+          "To eliminate the use of indigenous languages in academic writing"
+        ],
+        answer: 1,
+        explanation: "Postcolonialism challenges and deconstructs colonial narratives so that suppressed local voices and perspectives can be recovered."
+      },
+      {
+        id: 14,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "How does 'The Annales School' differ from traditional political history?",
+        options: [
+          "It focuses on long-term social, economic, and cultural structures rather than just political events",
+          "It studies only biographies of kings, presidents, and generals",
+          "It rejects all forms of economic and social data",
+          "It restricts historical analysis to a single 24-hour period"
+        ],
+        answer: 0,
+        explanation: "The Annales School shifts attention away from isolated political events and focuses on long-term social, economic, and cultural structures."
+      },
+      {
+        id: 15,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "What does 'Bagong Kasaysayan / Pantayong Pananaw' advocate in Philippine historiography?",
+        options: [
+          "Philippine history written by foreign scholars in Spanish for European audiences",
+          "Philippine history written by Filipinos, for Filipinos, in our own language and lens",
+          "A purely statistical history that excludes Filipino cultural concepts",
+          "Rewriting history using fictional myths without primary sources"
+        ],
+        answer: 1,
+        explanation: "Bagong Kasaysayan (Pantayong Pananaw, pioneered by Zeus Salazar) advocates Philippine history written by Filipinos, for Filipinos, using our own language and indigenous lens."
+      },
+      {
+        id: 16,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "Beyond examining the author and context of a text, what else does historiography evaluate?",
+        options: [
+          "The commercial resale price of rare books at auctions",
+          "The specific historical methodology and evidence used by the author",
+          "The font size and binding color of modern textbooks",
+          "The author's personal athletic achievements"
+        ],
+        answer: 1,
+        explanation: "Under 'Methods & Sources' (Page 3), historiography evaluates the specific historical methodology and evidence utilized by the author."
+      },
+      {
+        id: 17,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "Which metaphor does the Course Synthesis use on Page 4 to describe what historiography asks students to do?",
+        options: [
+          "Look through a telescope at distant galaxies",
+          "Look behind the curtain of historical writing",
+          "Build a wall between history and the social sciences",
+          "Memorize dates without questioning their authors"
+        ],
+        answer: 1,
+        explanation: "Page 4 states: 'Historiography asks us to look behind the curtain of historical writing. History doesn't work alone - it teams up with psychology, economics, sociology, and anthropology.'"
+      },
+      {
+        id: 18,
+        module: "Module 2: Historiography & Schools of Thought",
+        question: "A historian analyzing 300 years of Philippine agricultural shifts, trade patterns, and peasant life rather than single presidential elections is applying which school of thought?",
+        options: [
+          "Positivism",
+          "The Annales School",
+          "Colonial Apologetics",
+          "Biographical Determinism"
+        ],
+        answer: 1,
+        explanation: "Focusing on long-term social, economic, and cultural structures rather than short-term political events is the hallmark of The Annales School."
+      },
+
+      // --- MODULE 3: PURPOSE & NATURE OF THE DISCIPLINE (Q19–Q26) ---
+      {
+        id: 19,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "How does studying history foster 'National Unity' according to Module 3?",
+        options: [
+          "By enforcing identical political opinions among all citizens",
+          "By building shared identity and collective consciousness to unite a nation",
+          "By erasing regional languages and local heritage",
+          "By discouraging critical questions about past leaders"
+        ],
+        answer: 1,
+        explanation: "Module 3 explains that history contributes to 'National Unity' by building shared identity and collective consciousness that unites a nation."
+      },
+      {
+        id: 20,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "Which aspect of history's relevance uses lessons from the past to explain what created our present-day society?",
+        options: [
+          "Sense of the Present",
+          "External Criticism",
+          "Cultural Assimilation",
+          "Positivist Verification"
+        ],
+        answer: 0,
+        explanation: "'Sense of the Present' refers to using lessons from the past to explain how our present-day society came to be."
+      },
+      {
+        id: 21,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "Why does Module 3 emphasize 'Learning from Mistakes' as a key purpose of history?",
+        options: [
+          "To punish descendants of historical figures",
+          "To prevent repeating past errors in governance, society, and civic life",
+          "To prove that human progress is impossible",
+          "To replace constitutional law with ancient customs"
+        ],
+        answer: 1,
+        explanation: "Studying past mistakes equips citizens and leaders to avoid repeating errors in governance, society, and civic life."
+      },
+      {
+        id: 22,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "Why do some people mistakenly dismiss history as mere 'chismis' (gossip), and why is that dismissal wrong?",
+        options: [
+          "Because historians use social media; it is wrong because social media is always accurate",
+          "Because historians sometimes disagree; it is wrong because true history is strictly anchored in verified evidence, never rumor",
+          "Because history is written by journalists; it is wrong because journalists never make mistakes",
+          "Because history only studies celebrities; it is wrong because celebrities approve their biographies"
+        ],
+        answer: 1,
+        explanation: "Page 5 explains that while historians bring their own backgrounds to their writing and may disagree on interpretations, true history is strictly anchored in verified evidence—never rumors or gossip."
+      },
+      {
+        id: 23,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "How do historians systematically reconstruct the past from verified evidence?",
+        options: [
+          "By inventing dialogue to make stories dramatic",
+          "By accessing sources and organizing facts into timelines and cause-and-effect relationships",
+          "By ignoring conflicting primary accounts",
+          "By relying solely on intuition without citations"
+        ],
+        answer: 1,
+        explanation: "Under 'Reconstructing the Past,' historians access the past through sources and organize verified facts into coherent timelines and cause-and-effect sequences."
+      },
+      {
+        id: 24,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "What factors shape 'The Historian's Lens' when interpreting historical facts?",
+        options: [
+          "Only their physical height and eyesight",
+          "Their own historical context, environment, ideology, and education",
+          "Purely random chance",
+          "The weather on the day they publish a book"
+        ],
+        answer: 1,
+        explanation: "Module 3 notes that every historian is shaped by their own context, environment, ideology, and education, which influences how they frame questions while still remaining bound to verified evidence."
+      },
+      {
+        id: 25,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "Which relevance principle states that 'the deeper you learn how events unfolded, the better you understand human reality'?",
+        options: [
+          "Understanding Real Life",
+          "National Unity",
+          "Tertiary Indexing",
+          "Amalgamation"
+        ],
+        answer: 0,
+        explanation: "'Understanding Real Life' emphasizes that the deeper you learn how historical events unfolded, the better you understand human reality."
+      },
+      {
+        id: 26,
+        module: "Module 3: Purpose & Nature of the Discipline",
+        question: "Which statement accurately captures the balance between objectivity and subjectivity in history?",
+        options: [
+          "History is 100% fiction because every historian has a personal background",
+          "History involves a subjective human lens, yet its claims must remain strictly anchored in verified facts",
+          "History is purely mechanical and requires zero human interpretation",
+          "History allows historians to fabricate evidence if it supports national pride"
+        ],
+        answer: 1,
+        explanation: "Titled 'Subjective, Not \"Chismis\"', Module 3 teaches that although historians bring their own context and lens, history is strictly anchored in verified evidence—never rumor or mere opinion."
+      },
+
+      // --- MODULE 4: HISTORICAL METHODOLOGY (Q27–Q36) ---
+      {
+        id: 27,
+        module: "Module 4: Historical Methodology",
+        question: "What defines a 'Primary Source' in historical methodology?",
+        options: [
+          "A textbook written 100 years after an event by a university professor",
+          "A source produced at the exact same time as the event, period, or subject being studied",
+          "An encyclopedia index listing library call numbers",
+          "A modern documentary film summarizing ancient wars"
+        ],
+        answer: 1,
+        explanation: "Primary sources are produced at the exact same time as the event, period, or subject being studied (e.g., chronicles, diaries, speeches, artifacts)."
+      },
+      {
+        id: 28,
+        module: "Module 4: Historical Methodology",
+        question: "Which of the following sets consists exclusively of Primary Sources?",
+        options: [
+          "Textbooks, encyclopedias, and bibliographies",
+          "Chronicles, diaries, speeches, and contemporary artifacts",
+          "Literature reviews, journal summaries, and library catalogs",
+          "Modern blog posts summarizing Wikipedia articles"
+        ],
+        answer: 1,
+        explanation: "Module 4 explicitly gives chronicles, diaries, speeches, and artifacts as examples of Primary Sources produced contemporaneous with the event."
+      },
+      {
+        id: 29,
+        module: "Module 4: Historical Methodology",
+        question: "How is a 'Secondary Source' distinguished from a primary source?",
+        options: [
+          "It is written in a foreign language",
+          "It is produced later by an author who analyzed and used primary sources to write the material",
+          "It is always less reliable than an encyclopedia",
+          "It contains only raw, unedited archaeological pottery"
+        ],
+        answer: 1,
+        explanation: "Secondary sources are produced later by an author who analyzed and used primary sources to write the material (e.g., textbooks, journal articles)."
+      },
+      {
+        id: 30,
+        module: "Module 4: Historical Methodology",
+        question: "Bibliographies, library catalogs, and encyclopedias that index, identify, and locate primary and secondary sources are classified as:",
+        options: [
+          "Primary Sources",
+          "Secondary Sources",
+          "Tertiary Sources",
+          "Oral Epics"
+        ],
+        answer: 2,
+        explanation: "Module 4 defines 'Tertiary Sources' as reference tools that index, identify, and locate primary and secondary sources, such as bibliographies and encyclopedias."
+      },
+      {
+        id: 31,
+        module: "Module 4: Historical Methodology",
+        question: "What is the primary focus of 'External Criticism'?",
+        options: [
+          "Evaluating the author's emotional bias and truthfulness",
+          "Physical verification of a source's authenticity (paper, ink, handwriting, date, and provenance)",
+          "Comparing the literary style of two modern novels",
+          "Translating Latin documents into Filipino"
+        ],
+        answer: 1,
+        explanation: "External Criticism tests 'Authenticity' through physical verification—examining paper, ink, handwriting, date, and provenance to ensure the object or document is genuine."
+      },
+      {
+        id: 32,
+        module: "Module 4: Historical Methodology",
+        question: "What is the core question asked during 'External Criticism'?",
+        options: [
+          "\"Is the author credible, unbiased, and reporting facts accurately?\"",
+          "\"Is this historical document or artifact physically real and not a forgery?\"",
+          "\"How many copies of this book were sold upon publication?\"",
+          "\"Does this document support modern political parties?\""
+        ],
+        answer: 1,
+        explanation: "Page 6 specifies the Core Question of External Criticism: 'Is this historical document or artifact physically real and not a forgery?'"
+      },
+      {
+        id: 33,
+        module: "Module 4: Historical Methodology",
+        question: "What does 'Internal Criticism' evaluate in a historical source?",
+        options: [
+          "The chemical composition of the ink and age of the parchment",
+          "The credibility, truthfulness, accuracy, and factuality of the statements inside the source",
+          "The physical weight and dimensions of a stone monument",
+          "The archival shelf number where the manuscript is stored"
+        ],
+        answer: 1,
+        explanation: "Internal Criticism tests 'Credibility' through content examination—evaluating the truthfulness, accuracy, and factuality of the statements inside the source."
+      },
+      {
+        id: 34,
+        module: "Module 4: Historical Methodology",
+        question: "What is the core question asked during 'Internal Criticism'?",
+        options: [
+          "\"Is this document written on 16th-century paper?\"",
+          "\"Is the author credible, unbiased, and reporting facts accurately?\"",
+          "\"Who owns the copyright to this artifact?\"",
+          "\"Where was the physical manuscript excavated?\""
+        ],
+        answer: 1,
+        explanation: "Page 6 defines the Core Question of Internal Criticism: 'Is the author credible, unbiased, and reporting facts accurately?'"
+      },
+      {
+        id: 35,
+        module: "Module 4: Historical Methodology",
+        question: "A historian tests the chemical age of the ink and paper on a newly discovered 1898 letter before reading its message. Which methodological test is being performed?",
+        options: [
+          "Internal Criticism",
+          "External Criticism",
+          "Economic Psychology",
+          "Cultural Assimilation"
+        ],
+        answer: 1,
+        explanation: "Examining physical traits such as ink, paper, handwriting, date, and provenance to verify authenticity is External Criticism."
+      },
+      {
+        id: 36,
+        module: "Module 4: Historical Methodology",
+        question: "After confirming a 1521 chronicle is physically authentic, a scholar checks whether the chronicler exaggerated troop numbers or held colonial biases. This is an example of:",
+        options: [
+          "External Criticism",
+          "Internal Criticism",
+          "Tertiary Indexing",
+          "Amalgamation"
+        ],
+        answer: 1,
+        explanation: "Assessing author credibility, potential bias, and factual accuracy of the content inside an authentic source is Internal Criticism."
+      },
+
+      // --- MODULE 5: SELECTED PRIMARY SOURCES IN PHILIPPINE HISTORY (Q37–Q45) ---
+      {
+        id: 37,
+        module: "Module 5: Selected Primary Sources",
+        question: "Who wrote 'The First Voyage Around the World', which documents early Spanish-indigenous encounters, pre-colonial society, and the 1521 Battle of Mactan?",
+        options: [
+          "Emilio Jacinto",
+          "Antonio Pigafetta",
+          "Ambrosio Rianzares Bautista",
+          "Alfred McCoy"
+        ],
+        answer: 1,
+        explanation: "Antonio Pigafetta, the Venetian chronicler of Magellan's expedition, wrote 'The First Voyage Around the World,' detailing early encounters, pre-colonial society, and the Battle of Mactan (1521)."
+      },
+      {
+        id: 38,
+        module: "Module 5: Selected Primary Sources",
+        question: "Which primary source written by Emilio Jacinto served as the moral code, civic virtues, and egalitarian guide of the Philippine Revolution?",
+        options: [
+          "Proclamation of Philippine Independence",
+          "Kartilya ng Katipunan",
+          "Sa Aking Mga Kabata",
+          "The Code of Kalantiaw"
+        ],
+        answer: 1,
+        explanation: "Emilio Jacinto authored the 'Kartilya ng Katipunan,' establishing the moral code, civic virtues, and egalitarian principles of the Katipunan."
+      },
+      {
+        id: 39,
+        module: "Module 5: Selected Primary Sources",
+        question: "Who authored and read the 'Proclamation of Philippine Independence' in Kawit, Cavite on June 12, 1898?",
+        options: [
+          "Pres. Corazon Aquino",
+          "Ambrosio Rianzares Bautista",
+          "Zeus A. Salazar",
+          "Alfredo Roces"
+        ],
+        answer: 1,
+        explanation: "Ambrosio Rianzares Bautista authored the 'Proclamation of Philippine Independence' declared in Kawit, Cavite on June 12, 1898, which also explained the symbolic meaning of the flag."
+      },
+      {
+        id: 40,
+        module: "Module 5: Selected Primary Sources",
+        question: "Besides declaring Philippine sovereignty on June 12, 1898, what important national symbol is explained inside the Proclamation of Philippine Independence?",
+        options: [
+          "The design of the modern Philippine peso coin",
+          "The symbolic meaning of the Philippine flag",
+          "The lyrics of the Lupang Hinirang in English",
+          "The seal of the Supreme Court"
+        ],
+        answer: 1,
+        explanation: "Module 5 notes that Ambrosio Rianzares Bautista's Proclamation of Philippine Independence records the declaration of sovereignty in Kawit, Cavite (June 12, 1898) and the symbolic meaning of the flag."
+      },
+      {
+        id: 41,
+        module: "Module 5: Selected Primary Sources",
+        question: "Who compiled and analyzed 'Political Caricatures of the American Era (1900–1941)'?",
+        options: [
+          "Antonio Pigafetta and Ferdinand Magellan",
+          "Alfred McCoy and Alfredo Roces",
+          "J. L. P. Candelaria and V. C. Alphora",
+          "Paulo Freire and Ambeth Ocampo"
+        ],
+        answer: 1,
+        explanation: "Alfred McCoy and Alfredo Roces compiled 'Political Caricatures of the American Era (1900–1941),' showcasing satirical cartoons that exposed colonial politics, patronage, and everyday social struggles."
+      },
+      {
+        id: 42,
+        module: "Module 5: Selected Primary Sources",
+        question: "What historical realities do the satirical cartoons in 'Political Caricatures of the American Era (1900–1941)' expose?",
+        options: [
+          "Pre-colonial barangay trade with China",
+          "Colonial politics, patronage, and everyday social struggles under American rule",
+          "The 1986 EDSA People Power Revolution",
+          "The naval battles of the 1521 Magellan voyage"
+        ],
+        answer: 1,
+        explanation: "Module 5 highlights that McCoy & Roces's compilation reveals satirical cartoons exposing colonial politics, political patronage, and everyday social struggles between 1900 and 1941."
+      },
+      {
+        id: 43,
+        module: "Module 5: Selected Primary Sources",
+        question: "What were the two central themes of President Corazon Aquino's 1986 'Speech Before the U.S. Congress'?",
+        options: [
+          "Declaring war on Spain and designing a new flag",
+          "The restoration of Philippine democracy after EDSA People Power and an appeal for international support",
+          "Abolishing the Philippine Constitution and adopting feudalism",
+          "Protesting the 1872 Cavite Mutiny labor taxes"
+        ],
+        answer: 1,
+        explanation: "Pres. Corazon Aquino's 1986 Speech Before the U.S. Congress highlighted the peaceful restoration of Philippine democracy following the EDSA People Power Revolution and appealed for international support."
+      },
+      {
+        id: 44,
+        module: "Module 5: Selected Primary Sources",
+        question: "Which historical event from 1521 is documented in Antonio Pigafetta's 'The First Voyage Around the World'?",
+        options: [
+          "The Cry of Pugad Lawin",
+          "The Battle of Mactan",
+          "The 1872 Cavite Mutiny",
+          "The EDSA People Power Revolution"
+        ],
+        answer: 1,
+        explanation: "Antonio Pigafetta's chronicle documents early Spanish-indigenous encounters, pre-colonial society, and the Battle of Mactan in 1521."
+      },
+      {
+        id: 45,
+        module: "Module 5: Selected Primary Sources",
+        question: "According to Page 8, what overarching insight did analyzing both the content and context of the five selected primary sources reveal?",
+        options: [
+          "That Philippine society never changed between 1521 and 1986",
+          "How power, resistance, and identity evolved from the Spanish era to modern democracy",
+          "That primary sources are unnecessary if secondary textbooks exist",
+          "That only military documents matter in Philippine history"
+        ],
+        answer: 1,
+        explanation: "Page 8 concludes: 'Looking at both their content and context showed us how power, resistance, and identity evolved from the Spanish era to modern democracy.'"
+      },
+
+      // --- MODULE 6: SPACES FOR CONFLICT & CONTROVERSIES (Q46–Q55) ---
+      {
+        id: 46,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "According to Module 6, what three factors explain why historical interpretations of the same primary source vary?",
+        options: [
+          "Who reads the primary source, when it was read, and how it was read",
+          "The price of paper, the weather, and the library's location",
+          "The number of pages, the font style, and the cover art",
+          "The reader's age, height, and birthplace"
+        ],
+        answer: 0,
+        explanation: "Page 8 states under 'Why Interpretations Vary': 'Depends on who reads the primary source, when it was read, and how it was read.'"
+      },
+      {
+        id: 47,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "How is 'Multiperspectivity' defined in the Course Synthesis?",
+        options: [
+          "Accepting only the colonizer's official report as absolute truth",
+          "Viewing historical events, figures, and societies from multiple viewpoints — each potentially valid yet partial",
+          "Ignoring all eyewitness testimonies that disagree with one another",
+          "Writing history from a purely economic angle while ignoring culture"
+        ],
+        answer: 1,
+        explanation: "Module 6 defines Multiperspectivity as 'viewing historical events, figures, and societies from multiple viewpoints – each potentially valid yet partial.'"
+      },
+      {
+        id: 48,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "What did historical scholarship ultimately uncover about 'The Code of Kalantiaw'?",
+        options: [
+          "It was the earliest written constitution in Southeast Asia",
+          "It was exposed as a 20th-century historical hoax rather than genuine pre-colonial law",
+          "It was authored by Emilio Jacinto in 1896",
+          "It was discovered inside Rizal's cell in Fort Santiago"
+        ],
+        answer: 1,
+        explanation: "Module 6 notes that 'The Code of Kalantiaw' was exposed by historians as a 20th-century historical hoax rather than an authentic pre-colonial legal code."
+      },
+      {
+        id: 49,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "What is the central historical controversy surrounding the poem 'Sa Aking Mga Kabata'?",
+        options: [
+          "Whether it was originally written in French or German",
+          "An authorship debate questioning whether young Jose Rizal truly wrote the poem",
+          "Whether it was sung during the Battle of Mactan",
+          "Whether it was banned during the 1986 EDSA Revolution"
+        ],
+        answer: 1,
+        explanation: "The controversy around 'Sa Aking Mga Kabata' involves an authorship debate questioning whether young Jose Rizal truly wrote the poem."
+      },
+      {
+        id: 50,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "How was the controversy over the 'Site of the First Catholic Mass (1521)' between Butuan and Limasawa resolved?",
+        options: [
+          "Resolved in favor of Butuan through oral folklore",
+          "Resolved in favor of Limasawa via primary logs",
+          "Resolved in favor of Cebu via 20th-century paintings",
+          "Declared completely unsolvable by all historians"
+        ],
+        answer: 1,
+        explanation: "Page 9 states that the debate over the Site of the First Catholic Mass (Butuan vs. Limasawa, 1521) was 'resolved in favor of Limasawa via primary logs.'"
+      },
+      {
+        id: 51,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "How do Spanish accounts and Filipino accounts differ in interpreting the '1872 Cavite Mutiny'?",
+        options: [
+          "Spanish accounts portrayed it as a grand mutiny/conspiracy, whereas Filipino accounts viewed it as a localized labor and tax protest",
+          "Spanish accounts called it a peaceful festival, while Filipino accounts called it a foreign invasion",
+          "Both accounts agreed it was led by Emilio Aguinaldo",
+          "Spanish accounts blamed American troops, while Filipino accounts blamed Dutch traders"
+        ],
+        answer: 0,
+        explanation: "Module 6 contrasts Spanish accounts (which framed the 1872 Cavite Mutiny as a sweeping mutiny/conspiracy) against Filipino accounts (which framed it as a localized labor/tax protest)."
+      },
+      {
+        id: 52,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "What are the two major points of contention in 'Rizal's Retraction & Cry of Rebellion'?",
+        options: [
+          "Rizal's birthplace in Calamba and his medical degree in Madrid",
+          "Conflicting testimonies over Rizal's final hours and the exact date/site of the 1896 Cry (Pugad Lawin vs. Balintawak)",
+          "The authorship of Noli Me Tangere and the location of Dapitan",
+          "The color of the Katipunan flag and the year of the Battle of Manila Bay"
+        ],
+        answer: 1,
+        explanation: "Page 10 highlights 'conflicting testimonies over Rizal's final hours and the exact date/site of the 1896 Cry (Pugad Lawin vs. Balintawak).'"
+      },
+      {
+        id: 53,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "Why must students of history 'Track Shifts Over Time' in historical interpretation?",
+        options: [
+          "Because interpretations evolve as new evidence and perspectives emerge, and students must understand how and why narratives change",
+          "Because older interpretations are always legally prohibited",
+          "Because dates in the calendar change every century",
+          "Because primary sources rewrite themselves automatically"
+        ],
+        answer: 0,
+        explanation: "Module 6 explains under 'Tracking Shifts Over Time' that historical interpretations evolve, so students must track how and why historical narratives change."
+      },
+      {
+        id: 54,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "What role do 'Discrepancies & Dissent' across historical accounts play in scholarship?",
+        options: [
+          "They prove that history should never be taught in schools",
+          "Contradictions and ambiguities across accounts naturally spark scholarly debate and deeper inquiry",
+          "They allow historians to delete inconvenient primary sources",
+          "They mean only one witness is allowed to speak"
+        ],
+        answer: 1,
+        explanation: "Under 'Discrepancies & Dissent' (Page 9), contradictions and ambiguities across historical accounts naturally spark productive scholarly debate."
+      },
+      {
+        id: 55,
+        module: "Module 6: Spaces for Conflict & Controversies",
+        question: "According to Page 10, how does studying historical controversies like Limasawa vs. Butuan or Rizal's retraction benefit students?",
+        options: [
+          "It teaches students to blindly accept every rumor online",
+          "It sharpens critical thinking by showing how two witnesses can hold valid yet incomplete views",
+          "It eliminates the need to read primary documents",
+          "It proves that eyewitnesses never make errors"
+        ],
+        answer: 1,
+        explanation: "Page 10 explains: 'Multiperspectivity teaches us that two witnesses can have equally valid, yet incomplete, views of the same event. Tracking how debates like Limasawa vs. Butuan or Rizal's retraction change over time sharpens our critical thinking.'"
+      },
+
+      // --- MODULE 7: INTERDISCIPLINARY LENSES & SIKOLOHIYANG PILIPINO (Q56–Q64) ---
+      {
+        id: 56,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "Why does Module 7 argue that reading Philippine history requires a multi- and inter-disciplinary approach?",
+        options: [
+          "Because today's problems are direct consequences of past decisions, and understanding human behavior requires examining how environment and history shape actions",
+          "Because history departments lack enough professors to teach alone",
+          "Because primary sources are only written in mathematical equations",
+          "Because psychology has replaced history in the national curriculum"
+        ],
+        answer: 0,
+        explanation: "Page 10 emphasizes that today's problems stem from past decisions and events, requiring a multi- and inter-disciplinary approach to examine how environment and history shape human behavior."
+      },
+      {
+        id: 57,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "Which psychological lens examines how social interactions within groups and institutions affect individual behavior?",
+        options: [
+          "Economic Psychology",
+          "Social Psychology",
+          "Political Psychology",
+          "Evolutionary Biology"
+        ],
+        answer: 1,
+        explanation: "Module 7 defines 'Social Psychology' as the study of how social interactions within groups and institutions affect individual behavior."
+      },
+      {
+        id: 58,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "Which lens explores how individuals are shaped by cultural practices — and actively shape culture in return?",
+        options: [
+          "Cultural Psychology",
+          "Positivist Historiography",
+          "External Criticism",
+          "Tertiary Bibliography"
+        ],
+        answer: 0,
+        explanation: "'Cultural Psychology' examines the reciprocal relationship of how individuals are shaped by cultural practices and actively shape culture in return."
+      },
+      {
+        id: 59,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "What does 'Political Psychology' help historians and citizens understand?",
+        options: [
+          "The chemical composition of ballot ink",
+          "Politics, leaders, and voter behavior through psychological perspectives",
+          "Ancient volcanic eruptions in Luzon",
+          "Pre-colonial pottery techniques"
+        ],
+        answer: 1,
+        explanation: "Module 7 defines 'Political Psychology' as understanding politics, leaders, and voter behavior through psychological perspectives."
+      },
+      {
+        id: 60,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "How is 'Economic Psychology' described in Module 7?",
+        options: [
+          "Stock market speculation without historical context",
+          "Behavioral economics: analyzing economic choices across historical and cultural contexts",
+          "Printing currency during wartime",
+          "Taxation accounting for multinational banks"
+        ],
+        answer: 1,
+        explanation: "Page 11 defines 'Economic Psychology' as behavioral economics—analyzing economic choices across historical and cultural contexts."
+      },
+      {
+        id: 61,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "What is the core definition of 'Sikolohiyang Pilipino' (Filipino Psychology) given on Page 11?",
+        options: [
+          "Applying exclusively Western clinical tests to Filipino patients",
+          "Pagtuon ng pansin sa mga kaisipang Pilipino sa pamamagitan ng pag-aaral ng konseptong katutubo (centering Filipino thought through indigenous concepts)",
+          "Translating American textbooks word-for-word into Tagalog",
+          "Studying only colonial Spanish administrative manuals"
+        ],
+        answer: 1,
+        explanation: "Page 11 defines Sikolohiyang Pilipino as 'Pagtuon ng pansin sa mga kaisipang Pilipino sa pamamagitan ng pag-aaral ng konseptong katutubo'—centering Filipino thought through indigenous concepts rather than purely Western models."
+      },
+      {
+        id: 62,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "Why is 'Sikolohiyang Pilipino' vital when analyzing Philippine historical and contemporary social issues?",
+        options: [
+          "It helps us understand how Filipinos think and act based on our own native concepts rather than purely Western models",
+          "It eliminates the need to study Philippine history before 1946",
+          "It proves that culture has no effect on human decision-making",
+          "It restricts research strictly to laboratory experiments"
+        ],
+        answer: 0,
+        explanation: "Pages 11–12 note that using Sikolohiyang Pilipino helps us understand how Filipinos think and act based on our own native concepts rather than relying purely on Western psychological models."
+      },
+      {
+        id: 63,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "A researcher studying how Filipino voter loyalty and leadership expectations are influenced by historical patronage and psychological motives is applying:",
+        options: [
+          "Political Psychology",
+          "External Criticism",
+          "Tertiary Sourcing",
+          "Positivist Archiving"
+        ],
+        answer: 0,
+        explanation: "Analyzing politics, leaders, and voter behavior through psychological perspectives is the focus of Political Psychology."
+      },
+      {
+        id: 64,
+        module: "Module 7: Interdisciplinary Lenses on Society",
+        question: "Studying how historical scarcity and cultural values influence Filipino household saving and spending habits illustrates:",
+        options: [
+          "Economic Psychology (Behavioral Economics)",
+          "External Physical Verification",
+          "Colonial Cartography",
+          "The Annales Geography"
+        ],
+        answer: 0,
+        explanation: "Analyzing economic choices across historical and cultural contexts is defined in Module 7 as Economic Psychology (behavioral economics)."
+      },
+
+      // --- MODULE 8: CULTURAL CONTACT, SYNCRETISM & BORROWED INSTITUTIONS (Q65–Q73) ---
+      {
+        id: 65,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "In Module 8, what term refers to cultural change driven specifically by political conquest and colonial imposition?",
+        options: [
+          "Amalgamation",
+          "Acculturation",
+          "Multiperspectivity",
+          "Positivism"
+        ],
+        answer: 1,
+        explanation: "Page 12 defines 'Acculturation' as cultural change driven by political conquest and colonial imposition."
+      },
+      {
+        id: 66,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "How does 'Amalgamation' differ from cultural erasure?",
+        options: [
+          "It involves the blending of distinct cultures rather than one group eliminating another",
+          "It forces one group to completely abandon its native language overnight",
+          "It isolates two cultures so they never interact",
+          "It refers strictly to mining gold and silver ores"
+        ],
+        answer: 0,
+        explanation: "'Amalgamation' is defined on Page 12 as the blending of distinct cultures rather than one group eliminating another."
+      },
+      {
+        id: 67,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "What is 'Cultural Assimilation' according to Module 8?",
+        options: [
+          "One group gradually mixing and absorbing itself into another",
+          "Verifying the ink and paper of an old treaty",
+          "Reconciling indigenous religious beliefs with constitutional law",
+          "Writing history from the perspective of ordinary workers"
+        ],
+        answer: 0,
+        explanation: "Page 12 defines 'Cultural Assimilation' as one group gradually mixing and absorbing itself into another."
+      },
+      {
+        id: 68,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "Why does Module 8 characterize Philippine legal, political, and economic institutions as 'Borrowed Institutions'?",
+        options: [
+          "Because they are rented annually from international banks",
+          "Because they originated abroad and evolved in foreign contexts rather than organically from local traditions",
+          "Because they were invented entirely during the pre-colonial barangay period",
+          "Because they are temporary institutions set to expire every decade"
+        ],
+        answer: 1,
+        explanation: "Page 12 states under 'Borrowed Institutions' that Philippine legal, political, and economic institutions originated abroad and evolved in foreign contexts."
+      },
+      {
+        id: 69,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "What is 'Syncretism' as explained on Page 13 of the Course Synthesis?",
+        options: [
+          "The complete rejection of all foreign ideas and technologies",
+          "Reconciling indigenous traditions with foreign or modern systems (seen in religion and the Philippine Constitution)",
+          "A method for indexing library encyclopedias",
+          "The study of prehistoric fossils"
+        ],
+        answer: 1,
+        explanation: "Module 8 defines 'Syncretism' as reconciling indigenous traditions with foreign or modern systems, observable in both Philippine religion and the Philippine Constitution."
+      },
+      {
+        id: 70,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "What happens when borrowed foreign institutional systems are altered or distorted from their original form to fit local contexts?",
+        options: [
+          "All social inequality immediately disappears",
+          "Structural gaps and loopholes emerge, creating vulnerability to corruption",
+          "Written records become completely unnecessary",
+          "Colonialism automatically returns"
+        ],
+        answer: 1,
+        explanation: "Page 13 explains under 'Distortion of Rules' and 'Vulnerability to Corruption' that when borrowed systems are altered from their original form, gaps emerge that powerful elites exploit to circumvent laws."
+      },
+      {
+        id: 71,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "In which two major areas of Philippine history has elite exploitation of institutional loopholes been especially evident?",
+        options: [
+          "Space exploration and deep-sea mining",
+          "Philippine agrarian reform and taxation history",
+          "Olympic sports and classical music",
+          "Maritime navigation and meteorology"
+        ],
+        answer: 1,
+        explanation: "Page 13 explicitly states that powerful elites exploit cultural mismatches and distorted rules to circumvent laws, which is 'evident in Philippine agrarian reform and taxation history.'"
+      },
+      {
+        id: 72,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "Which two examples does the PDF cite to illustrate 'Syncretism' in Philippine society?",
+        options: [
+          "Astronomy and civil engineering",
+          "Religion and the Philippine Constitution",
+          "Basketball and cinema",
+          "Banking and telecommunications"
+        ],
+        answer: 1,
+        explanation: "Page 13 notes that reconciling indigenous traditions with foreign or modern systems (syncretism) is clearly seen in both Philippine religion and the Philippine Constitution."
+      },
+      {
+        id: 73,
+        module: "Module 8: Cultural Contact & Syncretism",
+        question: "Which pairing correctly contrasts 'Acculturation' and 'Amalgamation'?",
+        options: [
+          "Acculturation is driven by political conquest/colonial imposition; Amalgamation is the blending of distinct cultures without one eliminating the other",
+          "Acculturation is voluntary trade; Amalgamation is military genocide",
+          "Acculturation applies only to economics; Amalgamation applies only to biology",
+          "There is no difference; both mean physical verification of documents"
+        ],
+        answer: 0,
+        explanation: "Acculturation is cultural change driven by political conquest and colonial imposition, whereas Amalgamation is the blending of distinct cultures rather than one group eliminating another."
+      },
+
+      // --- MODULE 9: CRITICAL SOCIOLOGICAL LENS (Q74–Q81) ---
+      {
+        id: 74,
+        module: "Module 9: Critical Sociological Lens",
+        question: "Why do historians apply a 'Critical Sociological Lens' when foreign political and economic systems fail to fit local realities?",
+        options: [
+          "To examine who holds structural leverage and power in society",
+          "To avoid reading primary historical manuscripts",
+          "To prove that laws never affect ordinary citizens",
+          "To replace history with pure mathematics"
+        ],
+        answer: 0,
+        explanation: "Page 14 explains that because foreign political and economic systems often fail to fit local realities, historians apply sociological concepts to examine who holds leverage in society."
+      },
+      {
+        id: 75,
+        module: "Module 9: Critical Sociological Lens",
+        question: "Which of the following is the FIRST of the Five Sociological Questions used to analyze power and society?",
+        options: [
+          "Who won the most recent national election?",
+          "Who controls the production of knowledge?",
+          "What is the total population of the country?",
+          "When was the first printing press invented?"
+        ],
+        answer: 1,
+        explanation: "Question #1 of the Five Sociological Questions on Page 14 is: 'Who controls the production of knowledge?'"
+      },
+      {
+        id: 76,
+        module: "Module 9: Critical Sociological Lens",
+        question: "Which of the following is the SECOND of the Five Sociological Questions on Page 14?",
+        options: [
+          "Who controls the system of economic production?",
+          "Who wrote the oldest poem in Tagalog?",
+          "Which foreign country has the largest navy?",
+          "How many islands make up the archipelago?"
+        ],
+        answer: 0,
+        explanation: "Question #2 of the Five Sociological Questions is: 'Who controls the system of economic production?'"
+      },
+      {
+        id: 77,
+        module: "Module 9: Critical Sociological Lens",
+        question: "Complete the remaining three questions in the Five Sociological Questions framework: 'Whose interest is being protected and advanced?', 'Who benefits most from the system?', and ____?",
+        options: [
+          "\"Who holds more power?\"",
+          "\"Who owns the oldest artifact?\"",
+          "\"Who speaks the most languages?\"",
+          "\"Who travels abroad most frequently?\""
+        ],
+        answer: 0,
+        explanation: "The five questions on Page 14 are: (1) Who controls the production of knowledge? (2) Who controls the system of economic production? (3) Whose interest is being protected and advanced? (4) Who benefits most from the system? (5) Who holds more power?"
+      },
+      {
+        id: 78,
+        module: "Module 9: Critical Sociological Lens",
+        question: "When evaluating a contemporary controversy over land ownership, media ownership, or legislation, what do the Five Sociological Questions help uncover?",
+        options: [
+          "The grammatical errors in legislative bills",
+          "The structural roots of inequality—exposing who holds power and who truly benefits from the system",
+          "The exact birthdates of every senator",
+          "The architectural style of government buildings"
+        ],
+        answer: 1,
+        explanation: "Page 14 notes that whenever we examine a current issue—whether land ownership, media, or legislation—these five sociological questions expose who holds power and who truly benefits from the system."
+      },
+      {
+        id: 79,
+        module: "Module 9: Critical Sociological Lens",
+        question: "Asking 'Who controls the production of knowledge?' when studying media conglomerates or school textbooks connects directly to which Module 1 concept?",
+        options: [
+          "The Written Bias and Elite Lens controlling which narratives get recorded and legitimized",
+          "Physical verification of ink and paper",
+          "Volcanic soil fertility",
+          "Behavioral savings rates"
+        ],
+        answer: 0,
+        explanation: "Examining who controls knowledge production exposes how ruling elites or institutions shape dominant narratives, echoing Module 1's critique of the Colonial & Elite Lens."
+      },
+      {
+        id: 80,
+        module: "Module 9: Critical Sociological Lens",
+        question: "Which question from the Five Sociological Questions specifically investigates the material and financial winners of a policy or law?",
+        options: [
+          "\"Who benefits most from the system?\"",
+          "\"Is this document physically authentic?\"",
+          "\"When did the Battle of Mactan occur?\"",
+          "\"What language was the poem written in?\""
+        ],
+        answer: 0,
+        explanation: "Question #4 ('Who benefits most from the system?') alongside Question #3 ('Whose interest is being protected and advanced?') directly investigates who reaps the rewards of a policy or institution."
+      },
+      {
+        id: 81,
+        module: "Module 9: Critical Sociological Lens",
+        question: "Which statement is NOT one of the Five Sociological Questions listed on Page 14?",
+        options: [
+          "Who controls the production of knowledge?",
+          "Who controls the system of economic production?",
+          "Who fabricated the Code of Kalantiaw?",
+          "Who holds more power?"
+        ],
+        answer: 2,
+        explanation: "'Who fabricated the Code of Kalantiaw?' is a specific historical controversy question from Module 6, not one of the general Five Sociological Questions in Module 9."
+      },
+
+      // --- MODULE 10: FROM CLASSROOM TO COMMUNITY (Q82–Q89) ---
+      {
+        id: 82,
+        module: "Module 10: From Classroom to Community",
+        question: "How does Module 10 redefine the role of students in relation to Philippine history and society?",
+        options: [
+          "As passive spectators who simply memorize textbook chapters for exams",
+          "As active participants and 'Agents of Social Change' who help shape society and document our unfolding present",
+          "As neutral observers forbidden from participating in civic life",
+          "As amateur archaeologists restricted to foreign museums"
+        ],
+        answer: 1,
+        explanation: "Page 15 emphasizes that students are 'Agents of Social Change'—active participants, not passive spectators—who help write our story and shape society."
+      },
+      {
+        id: 83,
+        module: "Module 10: From Classroom to Community",
+        question: "Which three historical skills does Module 10 urge students to apply in everyday civic life?",
+        options: [
+          "Source criticism, multiperspectivity, and evidence-based reasoning",
+          "Memorization, calligraphy, and Latin translation",
+          "Cartography, tax auditing, and military drill",
+          "Rumor spreading, partisan campaigning, and speculation"
+        ],
+        answer: 0,
+        explanation: "Under 'Apply Historical Skills' (Page 15), students are called to use source criticism, multiperspectivity, and evidence-based reasoning in civic life."
+      },
+      {
+        id: 84,
+        module: "Module 10: From Classroom to Community",
+        question: "What does 'Online & Digital Research' involve as a practical way for students to do history?",
+        options: [
+          "Sharing unverified memes on social media",
+          "Verifying digital archives, digitized newspapers, and credible scholarly repositories",
+          "Copying anonymous forum posts without citations",
+          "Deleting old municipal websites"
+        ],
+        answer: 1,
+        explanation: "Page 15 lists 'Online & Digital Research' as verifying digital archives, digitized newspapers, and credible scholarly repositories."
+      },
+      {
+        id: 85,
+        module: "Module 10: From Classroom to Community",
+        question: "Where can students conduct 'Library & Archival Research' to uncover local history?",
+        options: [
+          "By exploring primary manuscripts, local collections, and municipal records",
+          "By reading only fictional romance novels",
+          "By ignoring local town halls and provincial libraries",
+          "By relying exclusively on television commercials"
+        ],
+        answer: 0,
+        explanation: "'Library & Archival Research' encourages students to explore primary manuscripts, local collections, and municipal records."
+      },
+      {
+        id: 86,
+        module: "Module 10: From Classroom to Community",
+        question: "How can students practice 'Biographies & Oral History' in their own communities?",
+        options: [
+          "By recording the life histories of family members, elders, and local community builders",
+          "By writing fictional biographies of movie characters",
+          "By interviewing only foreign tourists",
+          "By discarding family photographs and letters"
+        ],
+        answer: 0,
+        explanation: "Module 10 recommends recording life histories of family members, elders, and local community builders to preserve grassroots oral history."
+      },
+      {
+        id: 87,
+        module: "Module 10: From Classroom to Community",
+        question: "In which month is 'National Heritage Month' celebrated in the Philippines, as highlighted on Pages 15–16?",
+        options: [
+          "January",
+          "May",
+          "August",
+          "December"
+        ],
+        answer: 1,
+        explanation: "Pages 15 and 16 highlight 'National Heritage Month (May)' as an opportunity to engage with museums, heritage sites, and cultural preservation every May."
+      },
+      {
+        id: 88,
+        module: "Module 10: From Classroom to Community",
+        question: "What encouraging message does Page 16 give to students who think only professional scholars can contribute to history?",
+        options: [
+          "You must earn a doctorate before interviewing your grandparents",
+          "You don't need to be a professional historian to do history—interviewing elders, visiting local archives, and joining National Heritage Month actively shapes our nation's story",
+          "Only government officials are permitted to enter archives",
+          "Local community history is unimportant compared to foreign history"
+        ],
+        answer: 1,
+        explanation: "Page 16 states: 'You don't need to be a professional historian to do history. By interviewing elders for oral history, visiting local archives, and participating in National Heritage Month every May, you actively shape our nation's story.'"
+      },
+      {
+        id: 89,
+        module: "Module 10: From Classroom to Community",
+        question: "A student interviews a 90-year-old neighborhood midwife and transcribes her memories of post-war community healthcare. Which practical historical method is the student applying?",
+        options: [
+          "Biographies & Oral History",
+          "External Chemical Verification",
+          "Positivist Imperialism",
+          "Cultural Assimilation"
+        ],
+        answer: 0,
+        explanation: "Recording the life histories of elders and local community builders directly exemplifies 'Biographies & Oral History' from Module 10."
+      },
+
+      // --- MODULE 11: CONCLUSION & LIBERATING EDUCATION (Q90–Q96) ---
+      {
+        id: 90,
+        module: "Module 11: Conclusion & Liberating Education",
+        question: "According to Ambeth Ocampo (2022), why is it inaccurate to say 'history repeats itself'?",
+        options: [
+          "Because historical events are completely unrelated to human choices",
+          "Because history has no mind of its own—rather, it is we who repeat history because we don't know it, or ignore it at our peril",
+          "Because the calendar never repeats the same dates",
+          "Because historians erase past mistakes from textbooks"
+        ],
+        answer: 1,
+        explanation: "Ambeth Ocampo (2022) writes: '...history is about hope, not despair. History cannot repeat itself because it has no mind of its own... Rather, it is we who repeat history because we don't know it, or ignore it at our peril.'"
+      },
+      {
+        id: 91,
+        module: "Module 11: Conclusion & Liberating Education",
+        question: "In Ambeth Ocampo's 2022 quote, what fundamental emotion or outlook is history ultimately about?",
+        options: [
+          "Despair and fatalism",
+          "Hope, not despair",
+          "Cynicism and apathy",
+          "Vengeance and isolation"
+        ],
+        answer: 1,
+        explanation: "Ambeth Ocampo emphasizes that '...history is about hope, not despair,' because knowing the past empowers us not to repeat it."
+      },
+      {
+        id: 92,
+        module: "Module 11: Conclusion & Liberating Education",
+        question: "Which writer is quoted on Page 16 as saying, 'History doesn't repeat itself, but it often rhymes'?",
+        options: [
+          "Paulo Freire",
+          "Mark Twain",
+          "Antonio Pigafetta",
+          "Zeus A. Salazar"
+        ],
+        answer: 1,
+        explanation: "Mark Twain is quoted on Page 16: 'History doesn't repeat itself, but it often rhymes,' illustrating how recognizing recurring patterns empowers citizens to break cycles of injustice."
+      },
+      {
+        id: 93,
+        module: "Module 11: Conclusion & Liberating Education",
+        question: "According to critical pedagogue Paulo Freire, what happens 'when education is not liberating'?",
+        options: [
+          "Students become professional historians automatically",
+          "The dream of the oppressed is to become the oppressor",
+          "All social classes achieve instant equality",
+          "Colonial institutions dissolve on their own"
+        ],
+        answer: 1,
+        explanation: "Paulo Freire's famous warning on Page 16 states: 'When education is not liberating, the dream of the oppressed is to become the oppressor.'"
+      },
+      {
+        id: 94,
+        module: "Module 11: Conclusion & Liberating Education",
+        question: "Which literary character from Jose Rizal's works does the PDF pair with Paulo Freire's warning via the quote: 'Why independence, if the slaves of today will be the tyrants of tomorrow?'",
+        options: [
+          "Crisostomo Ibarra",
+          "Simoun (from El Filibusterismo)",
+          "Elias",
+          "Padre Damaso"
+        ],
+        answer: 1,
+        explanation: "Page 17 connects Paulo Freire's critical pedagogy with Simoun's famous question: 'Why independence, if the slaves of today will be the tyrants of tomorrow?'"
+      },
+      {
+        id: 95,
+        module: "Module 11: Conclusion & Liberating Education",
+        question: "What is the English translation of Dr. Jose Rizal's authentic historical quotation: 'Con el recuerdo del pasado, entro en el porvenir'?",
+        options: [
+          "\"Forget the past so you may conquer the world.\"",
+          "\"I enter the future with a memory of the past.\"",
+          "\"History is written solely by the victors.\"",
+          "\"Without written documents, there is no nation.\""
+        ],
+        answer: 1,
+        explanation: "Page 17 provides Dr. Jose Rizal's authentic quotation 'Con el recuerdo del pasado, entro en el porvenir' and translates it as 'I enter the future with a memory of the past.'"
+      },
+      {
+        id: 96,
+        module: "Module 11: Conclusion & Liberating Education",
+        question: "How does the conclusion on Page 17 synthesize Rizal, Ocampo, and Freire?",
+        options: [
+          "History traps us in past failures regardless of what we learn",
+          "History does not trap us; when education is truly liberating, knowing where we came from empowers us to build a fairer future",
+          "Only violent revolution without education can change society",
+          "Past memories should be erased to modernize the Philippines"
+        ],
+        answer: 1,
+        explanation: "Page 17 concludes: 'History does not trap us; as Ambeth Ocampo reminds us, history is about hope. When our education is truly liberating, knowing where we came from empowers us to build a fairer future.'"
+      },
+
+      // --- COURSE REFERENCES & SYNTHESIS INTEGRATION (Q97–Q100) ---
+      {
+        id: 97,
+        module: "Course References & Synthesis",
+        question: "Who authored the 2018 textbook 'Readings in Philippine History (1st ed.)' cited in the Course References on Page 17?",
+        options: [
+          "J. L. P. Candelaria and V. C. Alphora",
+          "Alfred McCoy and Alfredo Roces",
+          "C. Wright Mills and E. P. Thompson",
+          "L. Worthy, T. Lavigne, and F. Romero"
+        ],
+        answer: 0,
+        explanation: "The first reference on Page 17 is Candelaria, J. L. P., & Alphora, V. C. (2018), 'Readings in Philippine history' (1st ed.), published by Rex Book Store Inc."
+      },
+      {
+        id: 98,
+        module: "Course References & Synthesis",
+        question: "Which Filipino historian authored the seminal 2000 essay 'Ang pantayong pananaw sa agham panlipunan: Historiograpiya' cited on Page 18?",
+        options: [
+          "Ambeth R. Ocampo",
+          "Zeus A. Salazar",
+          "Ambrosio Rianzares Bautista",
+          "Emilio Jacinto"
+        ],
+        answer: 1,
+        explanation: "Page 18 cites Salazar, Z. A. (2000), 'Ang pantayong pananaw sa agham panlipunan: Historiograpiya,' in 'Pantayong pananaw: Ugat at kabuluhan' (pp. 67–125)."
+      },
+      {
+        id: 99,
+        module: "Course References & Synthesis",
+        question: "Which 1966 work by E. P. Thompson cited in the references aligns closely with Module 1's critique of elitist written history by championing grassroots perspectives?",
+        options: [
+          "\"History from below\" (Times Literary Supplement)",
+          "\"Philosophical Darwinism\" (Routledge)",
+          "\"Postcolonialism: Historical period\" (Britannica)",
+          "\"Advancing intercultural competence for global learners\""
+        ],
+        answer: 0,
+        explanation: "Page 18 cites Thompson, E. P. (1966), 'History from below,' Times Literary Supplement, 279–280—which pioneered writing history from the viewpoint of ordinary working people."
+      },
+      {
+        id: 100,
+        module: "Course References & Synthesis",
+        question: "Which classic 1959 sociological work by C. Wright Mills cited on Page 18 supports Module 9's effort to link personal troubles to broader historical and structural power?",
+        options: [
+          "The Promise of the Sociological Imagination (Oxford University Press)",
+          "Culture and Psychology (Maricopa Community Colleges)",
+          "Readings in Philippine History (Rex Book Store)",
+          "E. P. Thompson: A Life of Struggle (Books and Ideas)"
+        ],
+        answer: 0,
+        explanation: "Page 18 cites Mills, C. W. (1959), 'The promise of the sociological imagination' (Oxford University Press), which connects individual lives to larger historical and social structures."
+      }
+    ];
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT
+    // =========================================================================
+    let activeMode = 'reviewer'; // 'reviewer' | 'quiz'
+    let quizQuestions = [...allQuestions];
+    let currentIndex = 0;
+    let userAnswers = {}; // { questionId: selectedOptionIndex }
+    let isShuffled = false;
+    let isPracticingMissed = false;
+
+    // =========================================================================
+    // 4. INITIALIZATION & RENDERING FOR TAB 1 (COMPLETE STUDY REVIEWER)
+    // =========================================================================
+    function initReviewer() {
+      const pillsContainer = document.getElementById('module-pills');
+      pillsContainer.innerHTML = reviewerModules.map((mod, idx) => `
+        <a
+          href="#${mod.id}"
+          class="px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-[#d97706] hover:text-white text-slate-700 border border-slate-200 transition"
+        >
+          ${idx < 11 ? `M${idx + 1}: ${mod.title}` : 'References'}
+        </a>
+      `).join('');
+
+      renderReviewerCards(reviewerModules);
+    }
+
+    function renderReviewerCards(modulesList) {
+      const container = document.getElementById('reviewer-cards-container');
+      const emptyState = document.getElementById('reviewer-empty');
+
+      if (modulesList.length === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      container.innerHTML = modulesList.map(mod => `
+        <article id="${mod.id}" class="scroll-mt-28 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+          <!-- Module Header -->
+          <div class="bg-[#1e293b] px-5 sm:px-7 py-4 border-b-2 border-[#d97706] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-500/20 text-amber-300 text-xs font-bold tracking-wide mb-1">
+                ${mod.badge}
+              </span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-white font-serif">
+                ${mod.title}
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 font-medium">
+              ${mod.subtitle}
+            </p>
+          </div>
+
+          <!-- Module Body -->
+          <div class="p-5 sm:p-7 space-y-5">
+            <div class="grid grid-cols-1 ${mod.sections.length > 1 ? 'lg:grid-cols-2' : ''} gap-5">
+              ${mod.sections.map(sec => `
+                <div class="bg-slate-50 rounded-xl p-4 sm:p-5 border border-slate-200/80">
+                  <h4 class="text-sm sm:text-base font-extrabold text-[#1e293b] mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-[#d97706] inline-block"></span>
+                    ${sec.heading}
+                  </h4>
+                  <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                    ${sec.bullets.map(b => `
+                      <li class="flex items-start gap-2">
+                        <span class="text-amber-600 font-bold mt-0.5">•</span>
+                        <span>${b}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+              `).join('')}
+            </div>
+
+            <!-- Key Synthesis Callout -->
+            <div class="bg-amber-50/90 border-l-4 border-[#d97706] rounded-r-xl p-4">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-amber-800 mb-1">
+                💡 Key Synthesis Takeaway
+              </p>
+              <p class="text-sm text-slate-800 leading-relaxed font-medium">
+                ${mod.takeaway}
+              </p>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterReviewer() {
+      const query = document.getElementById('reviewer-search').value.trim().toLowerCase();
+      if (!query) {
+        renderReviewerCards(reviewerModules);
+        return;
+      }
+
+      const filtered = reviewerModules.filter(mod => {
+        const inHeader = mod.title.toLowerCase().includes(query) ||
+                         mod.subtitle.toLowerCase().includes(query) ||
+                         mod.badge.toLowerCase().includes(query) ||
+                         mod.takeaway.toLowerCase().includes(query);
+        const inSections = mod.sections.some(sec =>
+          sec.heading.toLowerCase().includes(query) ||
+          sec.bullets.some(b => b.toLowerCase().includes(query))
+        );
+        return inHeader || inSections;
+      });
+
+      renderReviewerCards(filtered);
+    }
+
+    function clearSearch() {
+      document.getElementById('reviewer-search').value = '';
+      renderReviewerCards(reviewerModules);
+    }
+
+    // =========================================================================
+    // 5. MODE SWITCHING (REVIEWER <-> 100-ITEM QUIZ)
+    // =========================================================================
+    function switchMode(mode) {
+      activeMode = mode;
+      const revTab = document.getElementById('tab-reviewer');
+      const quizTab = document.getElementById('tab-quiz');
+      const revSec = document.getElementById('reviewer-section');
+      const quizSec = document.getElementById('quiz-section');
+      const scorePill = document.getElementById('live-score-pill');
+
+      if (mode === 'reviewer') {
+        revTab.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 bg-[#d97706] text-white shadow";
+        revTab.setAttribute('aria-selected', 'true');
+        quizTab.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 text-slate-300 hover:text-white";
+        quizTab.setAttribute('aria-selected', 'false');
+
+        revSec.classList.remove('hidden');
+        quizSec.classList.add('hidden');
+        scorePill.classList.add('hidden');
+        scorePill.classList.remove('flex');
+      } else {
+        quizTab.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 bg-[#d97706] text-white shadow";
+        quizTab.setAttribute('aria-selected', 'true');
+        revTab.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 text-slate-300 hover:text-white";
+        revTab.setAttribute('aria-selected', 'false');
+
+        revSec.classList.add('hidden');
+        quizSec.classList.remove('hidden');
+        scorePill.classList.remove('hidden');
+        scorePill.classList.add('flex');
+
+        updateScoreHUD();
+        renderQuestion();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 6. QUIZ ENGINE LOGIC (IMMEDIATE REVEAL + SELF-PACED NEXT BUTTON)
+    // =========================================================================
+    function renderQuestion() {
+      const q = quizQuestions[currentIndex];
+      const total = quizQuestions.length;
+      const selectedOpt = userAnswers[q.id];
+      const isAnswered = selectedOpt !== undefined;
+
+      // Ensure Active Question card is visible and Summary is hidden
+      document.getElementById('active-question-wrapper').classList.remove('hidden');
+      document.getElementById('final-summary-wrapper').classList.add('hidden');
+
+      // Update Header Badges
+      document.getElementById('q-number-badge').textContent = `Question ${currentIndex + 1} of ${total}`;
+      document.getElementById('q-module-badge').textContent = q.module;
+      document.getElementById('q-status-badge').textContent = isAnswered
+        ? (selectedOpt === q.answer ? '✓ Answered Correctly' : '✗ Answered Incorrectly')
+        : 'Select an option below';
+
+      // Update Progress Bar
+      const pct = Math.round(((currentIndex + 1) / total) * 100);
+      document.getElementById('quiz-progress-bar').style.width = `${pct}%`;
+
+      // Question Text
+      document.getElementById('question-text').textContent = `${currentIndex + 1}. ${q.question}`;
+
+      // Render Options (A, B, C, D)
+      const letters = ['A', 'B', 'C', 'D'];
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = q.options.map((optText, idx) => {
+        let btnClasses = "w-full text-left p-4 sm:p-4.5 rounded-xl border-2 transition-all duration-150 flex items-start justify-between gap-3 ";
+        let badgeClasses = "w-7 h-7 rounded-lg flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5 ";
+        let statusTag = "";
+
+        if (!isAnswered) {
+          btnClasses += "border-slate-200 bg-white hover:border-[#d97706] hover:bg-amber-50/40 cursor-pointer shadow-xs";
+          badgeClasses += "bg-slate-100 text-[#1e293b]";
+        } else {
+          btnClasses += "cursor-default ";
+          if (idx === q.answer) {
+            // Correct option always highlighted in emerald green
+            btnClasses += "border-[#10b981] bg-emerald-50/90 text-emerald-950 shadow-sm";
+            badgeClasses += "bg-[#10b981] text-white";
+            statusTag = `<span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#10b981] text-white text-xs font-bold">✓ Correct Answer</span>`;
+          } else if (idx === selectedOpt && selectedOpt !== q.answer) {
+            // User's wrong selection highlighted in crimson red
+            btnClasses += "border-[#ef4444] bg-red-50/90 text-red-950";
+            badgeClasses += "bg-[#ef4444] text-white";
+            statusTag = `<span class="shrink-0 px-2.5 py-1 rounded-lg bg-[#ef4444] text-white text-xs font-bold">✗ Your Answer</span>`;
+          } else {
+            // Neutral locked option
+            btnClasses += "border-slate-200 bg-slate-50/70 text-slate-500 opacity-75";
+            badgeClasses += "bg-slate-200 text-slate-500";
+          }
+        }
+
+        return `
+          <button
+            type="button"
+            ${isAnswered ? 'disabled' : `onclick="selectOption(${idx})"`}
+            class="${btnClasses}"
+          >
+            <div class="flex items-start gap-3">
+              <span class="${badgeClasses}">${letters[idx]}</span>
+              <span class="text-sm sm:text-base font-medium leading-snug pt-0.5">${optText}</span>
+            </div>
+            ${statusTag}
+          </button>
+        `;
+      }).join('');
+
+      // Explanation Box & Self-Paced Next Button
+      const expBox = document.getElementById('explanation-box');
+      const expIcon = document.getElementById('explanation-icon');
+      const expHeading = document.getElementById('explanation-heading');
+      const expText = document.getElementById('explanation-text');
+      const nextBtn = document.getElementById('next-btn');
+      const nextBtnLabel = document.getElementById('next-btn-label');
+
+      if (isAnswered) {
+        const isCorrect = selectedOpt === q.answer;
+        expBox.classList.remove('hidden', 'border-[#10b981]', 'bg-emerald-50/60', 'border-[#ef4444]', 'bg-red-50/60');
+        if (isCorrect) {
+          expBox.classList.add('border-[#10b981]', 'bg-emerald-50/60');
+          expIcon.className = "w-8 h-8 rounded-full flex items-center justify-center shrink-0 font-bold text-white text-sm mt-0.5 bg-[#10b981]";
+          expIcon.textContent = "✓";
+          expHeading.className = "text-base font-extrabold mb-1 text-emerald-800";
+          expHeading.textContent = `Correct! (${letters[q.answer]}) is the right answer.`;
+        } else {
+          expBox.classList.add('border-[#ef4444]', 'bg-red-50/60');
+          expIcon.className = "w-8 h-8 rounded-full flex items-center justify-center shrink-0 font-bold text-white text-sm mt-0.5 bg-[#ef4444]";
+          expIcon.textContent = "✗";
+          expHeading.className = "text-base font-extrabold mb-1 text-red-800";
+          expHeading.textContent = `Incorrect — The correct answer is ${letters[q.answer]}.`;
+        }
+        expText.textContent = q.explanation;
+
+        // Show self-paced Next Question button
+        nextBtn.classList.remove('hidden');
+        if (currentIndex === total - 1) {
+          nextBtnLabel.textContent = "Finish & View Final Score 🏆";
+        } else {
+          nextBtnLabel.textContent = "Next Question →";
+        }
+      } else {
+        expBox.classList.add('hidden');
+        nextBtn.classList.add('hidden');
+      }
+
+      // Previous button state
+      document.getElementById('prev-btn').disabled = currentIndex === 0;
+
+      // Show "View Current Summary" if at least 1 question answered
+      const answeredCount = Object.keys(userAnswers).length;
+      const finishEarlyBtn = document.getElementById('finish-early-btn');
+      if (answeredCount > 0 && currentIndex < total - 1) {
+        finishEarlyBtn.classList.remove('hidden');
+      } else {
+        finishEarlyBtn.classList.add('hidden');
+      }
+
+      updateScoreHUD();
+    }
+
+    function selectOption(optionIdx) {
+      const q = quizQuestions[currentIndex];
+      if (userAnswers[q.id] !== undefined) return; // Lock once answered
+
+      userAnswers[q.id] = optionIdx;
+      renderQuestion();
+    }
+
+    function nextQuestion() {
+      if (currentIndex < quizQuestions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else {
+        showFinalSummary();
+      }
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function updateScoreHUD() {
+      const total = quizQuestions.length;
+      let correct = 0;
+      let answered = 0;
+
+      quizQuestions.forEach(q => {
+        if (userAnswers[q.id] !== undefined) {
+          answered++;
+          if (userAnswers[q.id] === q.answer) {
+            correct++;
+          }
+        }
+      });
+
+      const wrong = answered - correct;
+      const remaining = total - answered;
+      const accuracy = answered === 0 ? 0 : Math.round((correct / answered) * 100);
+
+      document.getElementById('header-score').textContent = correct;
+      document.getElementById('header-answered').textContent = answered;
+      document.getElementById('header-accuracy').textContent = `${accuracy}%`;
+      document.getElementById('header-progress').textContent = currentIndex + 1;
+      document.getElementById('header-total').textContent = total;
+
+      document.getElementById('stat-correct').textContent = correct;
+      document.getElementById('stat-wrong').textContent = wrong;
+      document.getElementById('stat-remaining').textContent = remaining;
+    }
+
+    // =========================================================================
+    // 7. QUESTION GRID DRAWER, SHUFFLE & RESET CONTROLS
+    // =========================================================================
+    function toggleGridModal() {
+      const modal = document.getElementById('grid-modal');
+      if (modal.classList.contains('hidden')) {
+        renderQuestionGrid();
+        modal.classList.remove('hidden');
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+
+    function renderQuestionGrid() {
+      const gridContainer = document.getElementById('question-grid-buttons');
+      gridContainer.innerHTML = quizQuestions.map((q, idx) => {
+        const ans = userAnswers[q.id];
+        let cls = "py-2 rounded-lg text-xs font-bold border transition ";
+        if (idx === currentIndex) {
+          cls += "bg-[#d97706] text-white border-amber-700 ring-2 ring-amber-300";
+        } else if (ans === undefined) {
+          cls += "bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-300";
+        } else if (ans === q.answer) {
+          cls += "bg-[#10b981] text-white border-emerald-600";
+        } else {
+          cls += "bg-[#ef4444] text-white border-red-600";
+        }
+
+        return `
+          <button
+            onclick="jumpToQuestion(${idx})"
+            class="${cls}"
+          >
+            ${idx + 1}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function jumpToQuestion(idx) {
+      currentIndex = idx;
+      toggleGridModal();
+      renderQuestion();
+    }
+
+    function toggleShuffle() {
+      isShuffled = !isShuffled;
+      const btn = document.getElementById('shuffle-btn');
+      btn.innerHTML = `<span>🔀 Shuffle: ${isShuffled ? 'ON' : 'OFF'}</span>`;
+      if (isShuffled) {
+        btn.classList.add('bg-amber-100', 'border-amber-300', 'text-amber-900');
+        // Fisher-Yates shuffle
+        const arr = [...quizQuestions];
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        quizQuestions = arr;
+      } else {
+        btn.classList.remove('bg-amber-100', 'border-amber-300', 'text-amber-900');
+        quizQuestions = isPracticingMissed
+          ? quizQuestions.sort((a, b) => a.id - b.id)
+          : [...allQuestions];
+      }
+      currentIndex = 0;
+      renderQuestion();
+    }
+
+    function openResetModal() {
+      document.getElementById('reset-modal').classList.remove('hidden');
+    }
+
+    function closeResetModal() {
+      document.getElementById('reset-modal').classList.add('hidden');
+    }
+
+    function confirmResetQuiz() {
+      closeResetModal();
+      resetQuiz(false);
+    }
+
+    function resetQuiz(keepMissedFilter = false) {
+      userAnswers = {};
+      currentIndex = 0;
+      if (!keepMissedFilter) {
+        isPracticingMissed = false;
+        quizQuestions = [...allQuestions];
+        if (isShuffled) {
+          for (let i = quizQuestions.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [quizQuestions[i], quizQuestions[j]] = [quizQuestions[j], quizQuestions[i]];
+          }
+        }
+      }
+      renderQuestion();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 8. FINAL SCORE SUMMARY SCREEN & MODULE BREAKDOWN
+    // =========================================================================
+    function showFinalSummary() {
+      document.getElementById('active-question-wrapper').classList.add('hidden');
+      document.getElementById('final-summary-wrapper').classList.remove('hidden');
+
+      const total = quizQuestions.length;
+      let correct = 0;
+      let missedQuestions = [];
+
+      quizQuestions.forEach(q => {
+        if (userAnswers[q.id] === q.answer) {
+          correct++;
+        } else {
+          missedQuestions.push(q);
+        }
+      });
+
+      const pct = Math.round((correct / total) * 100);
+      document.getElementById('final-score-num').textContent = correct;
+      document.getElementById('final-total-num').textContent = total;
+      document.getElementById('final-percentage').textContent = `${pct}%`;
+
+      // Tier & Feedback
+      const tierBadge = document.getElementById('final-tier-badge');
+      const feedbackMsg = document.getElementById('final-feedback-msg');
+
+      if (pct >= 90) {
+        tierBadge.textContent = "🏆 Summa Cum Laude Mastery • Outstanding Historian!";
+        feedbackMsg.textContent = "Exceptional command of Readings in Philippine History! You have mastered historiography, source criticism, controversies, interdisciplinary lenses, and liberating education.";
+      } else if (pct >= 75) {
+        tierBadge.textContent = "🌟 Magna Cum Laude Proficiency • Strong Mastery!";
+        feedbackMsg.textContent = "Great job! You demonstrated solid historical reasoning and comprehension across the 18-page synthesis. Review the missed items below to reach 100%.";
+      } else if (pct >= 60) {
+        tierBadge.textContent = "📘 Passing Proficiency • Good Foundation";
+        feedbackMsg.textContent = "You passed the practice exam! Focus on the modules with lower accuracy below and revisit the Complete Study Reviewer to strengthen weak areas.";
+      } else {
+        tierBadge.textContent = "📖 Needs Further Review • Keep Practicing!";
+        feedbackMsg.textContent = "Use the Module Breakdown below to identify which sections of the 18-page PDF need closer reading, then retake the quiz or practice your missed items.";
+      }
+
+      // Toggle "Practice Missed Questions Only" button visibility
+      const missedBtn = document.getElementById('practice-missed-btn');
+      if (missedQuestions.length > 0) {
+        missedBtn.classList.remove('hidden');
+        missedBtn.textContent = `🎯 Practice Missed Questions Only (${missedQuestions.length})`;
+      } else {
+        missedBtn.classList.add('hidden');
+      }
+
+      // Module-by-Module Breakdown
+      const moduleStats = {};
+      quizQuestions.forEach(q => {
+        if (!moduleStats[q.module]) {
+          moduleStats[q.module] = { total: 0, correct: 0 };
+        }
+        moduleStats[q.module].total++;
+        if (userAnswers[q.id] === q.answer) {
+          moduleStats[q.module].correct++;
+        }
+      });
+
+      const breakdownGrid = document.getElementById('module-breakdown-grid');
+      breakdownGrid.innerHTML = Object.entries(moduleStats).map(([modName, st]) => {
+        const modPct = Math.round((st.correct / st.total) * 100);
+        const barColor = modPct >= 80 ? 'bg-[#10b981]' : modPct >= 60 ? 'bg-[#d97706]' : 'bg-[#ef4444]';
+        return `
+          <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <p class="text-xs font-bold text-[#1e293b] leading-snug">${modName}</p>
+              <span class="text-xs font-extrabold px-2 py-0.5 rounded bg-white border border-slate-200 shrink-0">
+                ${st.correct}/${st.total} (${modPct}%)
+              </span>
+            </div>
+            <div class="w-full bg-slate-200 rounded-full h-2 overflow-hidden">
+              <div class="${barColor} h-2 rounded-full" style="width: ${modPct}%;"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      renderSummaryReview('all');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderSummaryReview(filterType) {
+      const btnAll = document.getElementById('review-filter-all');
+      const btnWrong = document.getElementById('review-filter-wrong');
+
+      if (filterType === 'all') {
+        btnAll.className = "px-3.5 py-1.5 rounded-lg text-xs font-bold bg-[#1e293b] text-white transition";
+        btnWrong.className = "px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition";
+      } else {
+        btnWrong.className = "px-3.5 py-1.5 rounded-lg text-xs font-bold bg-[#ef4444] text-white transition";
+        btnAll.className = "px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition";
+      }
+
+      const letters = ['A', 'B', 'C', 'D'];
+      const filteredItems = quizQuestions
+        .map((q, idx) => ({ q, idx, userAns: userAnswers[q.id] }))
+        .filter(item => {
+          if (filterType === 'wrong') {
+            return item.userAns !== item.q.answer;
+          }
+          return true;
+        });
+
+      const listContainer = document.getElementById('summary-review-list');
+      if (filteredItems.length === 0) {
+        listContainer.innerHTML = `
+          <div class="p-8 text-center bg-emerald-50 rounded-xl border border-emerald-200 text-emerald-800 font-bold">
+            🎉 Zero incorrect answers! Perfect mastery!
+          </div>
+        `;
+        return;
+      }
+
+      listContainer.innerHTML = filteredItems.map(({ q, idx, userAns }) => {
+        const isCorrect = userAns === q.answer;
+        const isUnanswered = userAns === undefined;
+        const borderCls = isCorrect ? 'border-emerald-200 bg-emerald-50/30' : 'border-red-200 bg-red-50/30';
+
+        return `
+          <div class="rounded-xl border ${borderCls} p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-extrabold text-slate-500">Item #${idx + 1} • ${q.module}</span>
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-bold ${isCorrect ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-800'}">
+                ${isCorrect ? '✓ Correct' : isUnanswered ? '⚠ Unanswered' : '✗ Incorrect'}
+              </span>
+            </div>
+            <p class="text-sm sm:text-base font-bold text-[#1e293b] mb-3">${q.question}</p>
+            <div class="space-y-1.5 text-xs sm:text-sm mb-3">
+              ${!isUnanswered ? `
+                <p class="${isCorrect ? 'text-emerald-700 font-semibold' : 'text-red-700 font-semibold'}">
+                  Your Answer: (${letters[userAns]}) ${q.options[userAns]}
+                </p>
+              ` : ''}
+              ${!isCorrect ? `
+                <p class="text-emerald-800 font-bold">
+                  Correct Answer: (${letters[q.answer]}) ${q.options[q.answer]}
+                </p>
+              ` : ''}
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 bg-white p-3 rounded-lg border border-slate-200/80">
+              <strong class="text-slate-800">Explanation:</strong> ${q.explanation}
+            </p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function practiceMissedOnly() {
+      const missed = quizQuestions.filter(q => userAnswers[q.id] !== q.answer);
+      if (missed.length === 0) return;
+
+      isPracticingMissed = true;
+      quizQuestions = missed;
+      resetQuiz(true);
+    }
+
+    // Boot application on load
+    window.addEventListener('DOMContentLoaded', () => {
+      initReviewer();
+    });
+  </script>
+</body>
+</html>
